@@ -1,72 +1,58 @@
 {
  "meta": {
-  "generated_at": "2026-11-19T20:37:41+00:00",
+  "generated_at": "2026-11-28T22:08:00+00:00",
   "database": "SQLite",
-  "orders_through": "2026-11-13",
-  "mornings_completed": 59,
-  "drive_legs_learned": 441,
-  "bls_months": "2026-09",
+  "orders_through": "2026-11-16",
+  "mornings_completed": 60,
+  "drive_legs_learned": 448,
+  "bls_months": "2026-10",
   "disclaimer": "Demo data. The bakery, customers and orders are invented by a seeded script; the demand patterns are ones we built in. Road times come from OpenStreetMap and ingredient prices from the U.S. Bureau of Labor Statistics. 'Old rule' results are simulated on the same mornings."
  },
  "run_sheet": {
-  "delivery_date": "2026-11-13",
+  "delivery_date": "2026-11-16",
   "status": "approved",
-  "oven": "medium",
-  "oven_pieces": 48,
-  "leave": "5:40",
-  "first_load": "5:38",
-  "back": "8:03",
-  "accepted": 8,
-  "declined_count": 5,
-  "pieces": 276,
-  "expected_profit": 391.04,
-  "expected_fresh": 0.957,
-  "old_rule_profit": -172.07,
+  "oven": "small",
+  "oven_pieces": 24,
+  "leave": "5:35",
+  "first_load": "5:30",
+  "back": "7:58",
+  "accepted": 7,
+  "declined_count": 1,
+  "pieces": 150,
+  "expected_profit": 154.25,
+  "expected_fresh": 1.0,
+  "old_rule_profit": 44.78,
   "costs": {
-   "van": 91.74,
-   "oven": 108.65,
-   "ingredients": 143.63,
-   "revenue": 735.06
+   "van": 93.75,
+   "oven": 74.01,
+   "ingredients": 78.12,
+   "revenue": 400.14
   },
   "per_oven": {
-   "small": 175.63,
-   "medium": 391.04,
-   "large": 343.52
+   "small": 154.25,
+   "medium": 132.46,
+   "large": 75.37
   },
   "events": [
    {
-    "min": 338.0,
-    "time": "5:38",
+    "min": 330.0,
+    "time": "5:30",
     "kind": "load",
-    "text": "Load 1 tray (6) for Cedar Springs Cafe",
-    "out": "5:56"
+    "text": "Load 2 trays (24) for Cedar Springs Cafe",
+    "out": "5:48"
    },
    {
-    "min": 340.0,
-    "time": "5:40",
+    "min": 335.0,
+    "time": "5:35",
     "kind": "leave",
     "text": "Leave the kitchen"
    },
    {
-    "min": 341.0,
-    "time": "5:41",
+    "min": 348.0,
+    "time": "5:48",
     "kind": "load",
-    "text": "Load 2 trays (24) for Cedar Springs Cafe",
-    "out": "5:59"
-   },
-   {
-    "min": 353.0,
-    "time": "5:53",
-    "kind": "load",
-    "text": "Load 1 tray (12) for M Street Morning",
-    "out": "6:11"
-   },
-   {
-    "min": 356.0,
-    "time": "5:56",
-    "kind": "load",
-    "text": "Load 1 tray (12) for M Street Morning",
-    "out": "6:14"
+    "text": "Load 2 trays (18) for Lakewood Perk",
+    "out": "6:06"
    },
    {
     "min": 360.0,
@@ -74,270 +60,157 @@
     "kind": "stop",
     "seq": 1,
     "text": "Stop 1: Cedar Springs Cafe",
-    "detail": "30 kolaches \u00b7 wanted by 6:00",
+    "detail": "24 kolaches \u00b7 wanted by 6:00",
     "fresh": true,
-    "oldest_tray_min": 4,
+    "oldest_tray_min": 12,
     "late": false,
-    "revenue": 81.0
+    "revenue": 64.8
    },
    {
-    "min": 363.0,
-    "time": "6:03",
+    "min": 366.0,
+    "time": "6:06",
     "kind": "load",
-    "text": "Load 1 tray (6) for Greenville Grounds",
-    "out": "6:21"
+    "text": "Load 2 trays (24) for Ellum Grind",
+    "out": "6:24"
    },
    {
-    "min": 367.0,
-    "time": "6:07",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Greenville Grounds",
-    "out": "6:25"
-   },
-   {
-    "min": 371.0,
-    "time": "6:11",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Greenville Grounds",
-    "out": "6:29"
-   },
-   {
-    "min": 375.4318181818182,
-    "time": "6:15",
+    "min": 377.55400155400156,
+    "time": "6:18",
     "kind": "stop",
     "seq": 2,
-    "text": "Stop 2: M Street Morning",
-    "detail": "24 kolaches \u00b7 wanted by 6:30",
+    "text": "Stop 2: Lakewood Perk",
+    "detail": "18 kolaches \u00b7 wanted by 6:30",
     "fresh": true,
-    "oldest_tray_min": 4,
+    "oldest_tray_min": 12,
     "late": false,
-    "revenue": 67.2
+    "revenue": 52.2
    },
    {
-    "min": 379.0,
-    "time": "6:19",
+    "min": 384.0,
+    "time": "6:24",
     "kind": "load",
-    "text": "Load 1 tray (12) for Ellum Grind",
-    "out": "6:37"
+    "text": "Load 2 trays (18) for Cedars Roastery",
+    "out": "6:42"
    },
    {
-    "min": 381.0,
-    "time": "6:21",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Ellum Grind",
-    "out": "6:39"
-   },
-   {
-    "min": 385.0,
-    "time": "6:25",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Ellum Grind",
-    "out": "6:43"
-   },
-   {
-    "min": 390.0,
-    "time": "6:30",
+    "min": 391.22433122433125,
+    "time": "6:31",
     "kind": "stop",
     "seq": 3,
-    "text": "Stop 3: Greenville Grounds",
-    "detail": "30 kolaches \u00b7 wanted by 7:00",
-    "fresh": true,
-    "oldest_tray_min": 9,
-    "late": false,
-    "revenue": 82.5
-   },
-   {
-    "min": 396.0,
-    "time": "6:36",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Groves Coffee",
-    "out": "6:54"
-   },
-   {
-    "min": 397.0,
-    "time": "6:37",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Groves Coffee",
-    "out": "6:55"
-   },
-   {
-    "min": 399.0,
-    "time": "6:39",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Groves Coffee",
-    "out": "6:57"
-   },
-   {
-    "min": 404.1326530612245,
-    "time": "6:44",
-    "kind": "stop",
-    "seq": 4,
-    "text": "Stop 4: Ellum Grind",
-    "detail": "36 kolaches \u00b7 wanted by 6:45",
+    "text": "Stop 3: Ellum Grind",
+    "detail": "24 kolaches \u00b7 wanted by 7:00",
     "fresh": true,
     "oldest_tray_min": 7,
     "late": false,
-    "revenue": 99.0
+    "revenue": 66.0
    },
    {
-    "min": 414.0,
-    "time": "6:54",
+    "min": 403.2195041929555,
+    "time": "6:43",
+    "kind": "stop",
+    "seq": 4,
+    "text": "Stop 4: Cedars Roastery",
+    "detail": "18 kolaches \u00b7 wanted by 6:45",
+    "fresh": true,
+    "oldest_tray_min": 1,
+    "late": false,
+    "revenue": 47.7
+   },
+   {
+    "min": 404.0,
+    "time": "6:44",
     "kind": "load",
-    "text": "Load 2 trays (24) for Bishop Bean",
-    "out": "7:12"
+    "text": "Load 2 trays (24) for White Rock Brew",
+    "out": "7:02"
    },
    {
-    "min": 415.0,
-    "time": "6:55",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Bishop Bean",
-    "out": "7:13"
-   },
-   {
-    "min": 417.0,
-    "time": "6:57",
-    "kind": "load",
-    "text": "Load 1 tray (12) for Harwood Clinic Staff Room",
-    "out": "7:15"
-   },
-   {
-    "min": 420.0,
-    "time": "7:00",
+    "min": 423.2596827643841,
+    "time": "7:03",
     "kind": "stop",
     "seq": 5,
-    "text": "Stop 5: Groves Coffee",
-    "detail": "36 kolaches \u00b7 wanted by 7:00",
+    "text": "Stop 5: White Rock Brew",
+    "detail": "24 kolaches \u00b7 wanted by 7:15",
     "fresh": true,
-    "oldest_tray_min": 6,
+    "oldest_tray_min": 1,
     "late": false,
-    "revenue": 99.0
+    "revenue": 66.0
    },
    {
-    "min": 432.0,
-    "time": "7:12",
+    "min": 428.0,
+    "time": "7:08",
     "kind": "load",
-    "text": "Load 2 trays (24) for Harwood Clinic Staff Room",
-    "out": "7:30"
+    "text": "Load 2 trays (24) for Groves Coffee",
+    "out": "7:26"
    },
    {
-    "min": 434.9533527416542,
-    "time": "7:15",
+    "min": 446.0,
+    "time": "7:26",
+    "kind": "load",
+    "text": "Load 2 trays (18) for Uptown Commons Cowork",
+    "out": "7:44"
+   },
+   {
+    "min": 449.53441944748374,
+    "time": "7:30",
     "kind": "stop",
     "seq": 6,
-    "text": "Stop 6: Bishop Bean",
-    "detail": "36 kolaches \u00b7 wanted by 7:15",
+    "text": "Stop 6: Groves Coffee",
+    "detail": "24 kolaches \u00b7 wanted by 7:30",
     "fresh": true,
-    "oldest_tray_min": 3,
+    "oldest_tray_min": 4,
     "late": false,
-    "revenue": 102.6
+    "revenue": 66.0
    },
    {
-    "min": 435.0,
-    "time": "7:15",
-    "kind": "load",
-    "text": "Load 2 trays (24) for Harwood Clinic Staff Room",
-    "out": "7:33"
-   },
-   {
-    "min": 450.0,
-    "time": "7:30",
-    "kind": "load",
-    "text": "Load 2 trays (24) for Uptown Commons Cowork",
-    "out": "7:48"
-   },
-   {
-    "min": 454.90418011287954,
-    "time": "7:35",
+    "min": 465.0069469200112,
+    "time": "7:45",
     "kind": "stop",
     "seq": 7,
-    "text": "Stop 7: Harwood Clinic Staff Room",
-    "detail": "60 kolaches \u00b7 wanted by 7:30",
-    "fresh": false,
-    "oldest_tray_min": 20,
-    "late": true,
-    "revenue": 141.36
-   },
-   {
-    "min": 469.83903097630184,
-    "time": "7:50",
-    "kind": "stop",
-    "seq": 8,
-    "text": "Stop 8: Uptown Commons Cowork",
-    "detail": "24 kolaches \u00b7 wanted by 8:00",
+    "text": "Stop 7: Uptown Commons Cowork",
+    "detail": "18 kolaches \u00b7 wanted by 7:45",
     "fresh": true,
-    "oldest_tray_min": 2,
+    "oldest_tray_min": 1,
     "late": false,
-    "revenue": 62.4
+    "revenue": 37.44
    },
    {
-    "min": 482.8602240689235,
-    "time": "8:03",
+    "min": 478.0281400126329,
+    "time": "7:58",
     "kind": "back",
     "text": "Back at the kitchen"
    }
   ],
   "declined": [
    {
-    "customer": "Lakewood Perk",
-    "why": "Taking it would lower profit by $51: they want it by 6:15, and the earliest the van could get there without making other stops late is 8:08.",
-    "by": "planner"
-   },
-   {
-    "customer": "White Rock Brew",
-    "why": "Taking it would lower profit by $63: they want it by 7:00, and the earliest the van could get there without making other stops late is 8:13.",
-    "by": "planner"
-   },
-   {
-    "customer": "Arlington Daily Grind",
+    "customer": "Legacy Plano Coffee",
     "why": "[C4] Outside the service area (28 km from the kitchen; limit 12 km).",
     "by": "order check"
-   },
-   {
-    "customer": "Ellum Grind",
-    "why": "[C6] Replaced by a later submission (O1113-12). Only this order is declined: their order O1113-12 (36 pcs) is still on the route.",
-    "by": "order check"
-   },
-   {
-    "customer": "Harwood Clinic Staff Room",
-    "why": "[C6] Replaced by a later submission (O1113-09). Only this order is declined: their order O1113-09 (60 pcs) is still on the route.",
-    "by": "order check"
    }
   ],
-  "flags": [
-   {
-    "customer": "Cedar Springs Cafe",
-    "text": "No wanted-by time. Assumed opening time 6:00.",
-    "rule": "C8"
-   },
-   {
-    "customer": "M Street Morning",
-    "text": "Quantity '24 pieces' read as 24.",
-    "rule": "C7"
-   }
-  ],
-  "optimizer_rounds": 26,
-  "bls_months": "2026-09",
+  "flags": [],
+  "optimizer_rounds": 6,
+  "bls_months": "2026-10",
   "van_rate_per_hour": 38.0,
   "pnl": {
    "basis": "expected",
-   "pieces": 276,
+   "pieces": 150,
    "refused_pieces": 0,
-   "list_sales": 779.7,
-   "markdowns": 44.64,
+   "list_sales": 409.5,
+   "markdowns": 9.36,
    "spoilage": 0.0,
-   "net_sales": 735.06,
-   "cogs": 143.63,
-   "gross_profit": 591.43,
-   "run_cost": 200.39,
-   "contribution": 391.04,
-   "gross_margin": 0.8046,
-   "contribution_margin": 0.532,
-   "price_realisation": 0.9427,
+   "net_sales": 400.14,
+   "cogs": 78.12,
+   "gross_profit": 322.02,
+   "run_cost": 167.77,
+   "contribution": 154.25,
+   "gross_margin": 0.8048,
+   "contribution_margin": 0.3855,
+   "price_realisation": 0.9771,
    "spoilage_rate": 0.0,
-   "sales_per_kolache": 2.6633,
-   "cost_per_kolache": 1.2465,
-   "contribution_per_kolache": 1.4168,
-   "break_even_kolaches": 93.5153
+   "sales_per_kolache": 2.6676,
+   "cost_per_kolache": 1.6392,
+   "contribution_per_kolache": 1.0284,
+   "break_even_kolaches": 78.1468
   }
  },
  "route": {
@@ -347,10 +220,116 @@
    "lon": -96.8205
   },
   "next": {
-   "delivery_date": "2026-11-13",
+   "delivery_date": "2026-11-16",
    "kind": "planned",
+   "leave_min": 335.0,
+   "back_min": 478.0281400126329,
+   "stops": [
+    {
+     "seq": 1,
+     "customer": "Cedar Springs Cafe",
+     "lat": 32.811,
+     "lon": -96.811,
+     "pieces": 24,
+     "arrive_min": 338.0,
+     "handoff_min": 360.0,
+     "depart_min": 368.0,
+     "arrive": "5:38",
+     "handoff": "6:00",
+     "depart": "6:08",
+     "planned_arrive": "5:38"
+    },
+    {
+     "seq": 2,
+     "customer": "Lakewood Perk",
+     "lat": 32.813,
+     "lon": -96.752,
+     "pieces": 18,
+     "arrive_min": 377.6,
+     "handoff_min": 377.6,
+     "depart_min": 385.6,
+     "arrive": "6:18",
+     "handoff": "6:18",
+     "depart": "6:26",
+     "planned_arrive": "6:18"
+    },
+    {
+     "seq": 3,
+     "customer": "Ellum Grind",
+     "lat": 32.7841,
+     "lon": -96.7812,
+     "pieces": 24,
+     "arrive_min": 391.2,
+     "handoff_min": 391.2,
+     "depart_min": 399.2,
+     "arrive": "6:31",
+     "handoff": "6:31",
+     "depart": "6:39",
+     "planned_arrive": "6:31"
+    },
+    {
+     "seq": 4,
+     "customer": "Cedars Roastery",
+     "lat": 32.77,
+     "lon": -96.795,
+     "pieces": 18,
+     "arrive_min": 403.2,
+     "handoff_min": 403.2,
+     "depart_min": 411.2,
+     "arrive": "6:43",
+     "handoff": "6:43",
+     "depart": "6:51",
+     "planned_arrive": "6:43"
+    },
+    {
+     "seq": 5,
+     "customer": "White Rock Brew",
+     "lat": 32.827,
+     "lon": -96.729,
+     "pieces": 24,
+     "arrive_min": 423.3,
+     "handoff_min": 423.3,
+     "depart_min": 431.3,
+     "arrive": "7:03",
+     "handoff": "7:03",
+     "depart": "7:11",
+     "planned_arrive": "7:03"
+    },
+    {
+     "seq": 6,
+     "customer": "Groves Coffee",
+     "lat": 32.779,
+     "lon": -96.838,
+     "pieces": 24,
+     "arrive_min": 449.5,
+     "handoff_min": 449.5,
+     "depart_min": 457.5,
+     "arrive": "7:30",
+     "handoff": "7:30",
+     "depart": "7:38",
+     "planned_arrive": "7:30"
+    },
+    {
+     "seq": 7,
+     "customer": "Uptown Commons Cowork",
+     "lat": 32.799,
+     "lon": -96.801,
+     "pieces": 18,
+     "arrive_min": 465.0,
+     "handoff_min": 465.0,
+     "depart_min": 473.0,
+     "arrive": "7:45",
+     "handoff": "7:45",
+     "depart": "7:53",
+     "planned_arrive": "7:45"
+    }
+   ]
+  },
+  "last": {
+   "delivery_date": "2026-11-13",
+   "kind": "actual",
    "leave_min": 340.0,
-   "back_min": 482.8602240689235,
+   "back_min": 486.25443748605625,
    "stops": [
     {
      "seq": 1,
@@ -358,7 +337,7 @@
      "lat": 32.811,
      "lon": -96.811,
      "pieces": 30,
-     "arrive_min": 343.0,
+     "arrive_min": 343.2,
      "handoff_min": 360.0,
      "depart_min": 368.0,
      "arrive": "5:43",
@@ -386,10 +365,10 @@
      "lat": 32.816,
      "lon": -96.77,
      "pieces": 30,
-     "arrive_min": 386.4,
+     "arrive_min": 386.7,
      "handoff_min": 390.0,
      "depart_min": 398.0,
-     "arrive": "6:26",
+     "arrive": "6:27",
      "handoff": "6:30",
      "depart": "6:38",
      "planned_arrive": "6:26"
@@ -414,126 +393,6 @@
      "lat": 32.779,
      "lon": -96.838,
      "pieces": 36,
-     "arrive_min": 419.9,
-     "handoff_min": 420.0,
-     "depart_min": 428.0,
-     "arrive": "7:00",
-     "handoff": "7:00",
-     "depart": "7:08",
-     "planned_arrive": "7:00"
-    },
-    {
-     "seq": 6,
-     "customer": "Bishop Bean",
-     "lat": 32.7489,
-     "lon": -96.8285,
-     "pieces": 36,
-     "arrive_min": 435.0,
-     "handoff_min": 435.0,
-     "depart_min": 443.0,
-     "arrive": "7:15",
-     "handoff": "7:15",
-     "depart": "7:23",
-     "planned_arrive": "7:15"
-    },
-    {
-     "seq": 7,
-     "customer": "Harwood Clinic Staff Room",
-     "lat": 32.812,
-     "lon": -96.838,
-     "pieces": 60,
-     "arrive_min": 454.9,
-     "handoff_min": 454.9,
-     "depart_min": 462.9,
-     "arrive": "7:35",
-     "handoff": "7:35",
-     "depart": "7:43",
-     "planned_arrive": "7:35"
-    },
-    {
-     "seq": 8,
-     "customer": "Uptown Commons Cowork",
-     "lat": 32.799,
-     "lon": -96.801,
-     "pieces": 24,
-     "arrive_min": 469.8,
-     "handoff_min": 469.8,
-     "depart_min": 477.8,
-     "arrive": "7:50",
-     "handoff": "7:50",
-     "depart": "7:58",
-     "planned_arrive": "7:50"
-    }
-   ]
-  },
-  "last": {
-   "delivery_date": "2026-11-12",
-   "kind": "actual",
-   "leave_min": 353.0,
-   "back_min": 504.1425168379797,
-   "stops": [
-    {
-     "seq": 1,
-     "customer": "Lakewood Perk",
-     "lat": 32.813,
-     "lon": -96.752,
-     "pieces": 24,
-     "arrive_min": 362.0,
-     "handoff_min": 364.0,
-     "depart_min": 372.0,
-     "arrive": "6:02",
-     "handoff": "6:04",
-     "depart": "6:12",
-     "planned_arrive": "6:04"
-    },
-    {
-     "seq": 2,
-     "customer": "M Street Morning",
-     "lat": 32.831,
-     "lon": -96.771,
-     "pieces": 18,
-     "arrive_min": 377.7,
-     "handoff_min": 377.7,
-     "depart_min": 385.7,
-     "arrive": "6:18",
-     "handoff": "6:18",
-     "depart": "6:26",
-     "planned_arrive": "6:17"
-    },
-    {
-     "seq": 3,
-     "customer": "Ellum Grind",
-     "lat": 32.7841,
-     "lon": -96.7812,
-     "pieces": 18,
-     "arrive_min": 392.6,
-     "handoff_min": 392.6,
-     "depart_min": 400.6,
-     "arrive": "6:33",
-     "handoff": "6:33",
-     "depart": "6:41",
-     "planned_arrive": "6:33"
-    },
-    {
-     "seq": 4,
-     "customer": "Cedars Roastery",
-     "lat": 32.77,
-     "lon": -96.795,
-     "pieces": 24,
-     "arrive_min": 404.2,
-     "handoff_min": 404.2,
-     "depart_min": 412.2,
-     "arrive": "6:44",
-     "handoff": "6:44",
-     "depart": "6:52",
-     "planned_arrive": "6:45"
-    },
-    {
-     "seq": 5,
-     "customer": "Groves Coffee",
-     "lat": 32.779,
-     "lon": -96.838,
-     "pieces": 30,
      "arrive_min": 419.0,
      "handoff_min": 420.0,
      "depart_min": 428.0,
@@ -544,98 +403,120 @@
     },
     {
      "seq": 6,
-     "customer": "Victory Desk Cowork",
-     "lat": 32.7875,
-     "lon": -96.81,
-     "pieces": 30,
-     "arrive_min": 432.3,
-     "handoff_min": 480.0,
-     "depart_min": 488.0,
-     "arrive": "7:12",
-     "handoff": "8:00",
-     "depart": "8:08",
-     "planned_arrive": "7:13"
+     "customer": "Bishop Bean",
+     "lat": 32.7489,
+     "lon": -96.8285,
+     "pieces": 36,
+     "arrive_min": 434.3,
+     "handoff_min": 434.3,
+     "depart_min": 442.3,
+     "arrive": "7:14",
+     "handoff": "7:14",
+     "depart": "7:22",
+     "planned_arrive": "7:15"
     },
     {
      "seq": 7,
-     "customer": "Main Street Law Breakfast",
-     "lat": 32.781,
-     "lon": -96.798,
-     "pieces": 42,
-     "arrive_min": 491.1,
-     "handoff_min": 491.1,
-     "depart_min": 499.1,
-     "arrive": "8:11",
-     "handoff": "8:11",
-     "depart": "8:19",
-     "planned_arrive": "8:11"
+     "customer": "Harwood Clinic Staff Room",
+     "lat": 32.812,
+     "lon": -96.838,
+     "pieces": 60,
+     "arrive_min": 458.1,
+     "handoff_min": 458.1,
+     "depart_min": 466.1,
+     "arrive": "7:38",
+     "handoff": "7:38",
+     "depart": "7:46",
+     "planned_arrive": "7:35"
+    },
+    {
+     "seq": 8,
+     "customer": "Uptown Commons Cowork",
+     "lat": 32.799,
+     "lon": -96.801,
+     "pieces": 24,
+     "arrive_min": 472.9,
+     "handoff_min": 472.9,
+     "depart_min": 480.9,
+     "arrive": "7:53",
+     "handoff": "7:53",
+     "depart": "8:01",
+     "planned_arrive": "7:50"
     }
    ]
   }
  },
  "last_morning": {
-  "delivery_date": "2026-11-12",
-  "planned_profit": 201.44,
-  "actual_profit": 202.66,
-  "actual_fresh": 1.0,
+  "delivery_date": "2026-11-13",
+  "planned_profit": 391.04,
+  "actual_profit": 386.34,
+  "actual_fresh": 0.957,
   "refused_pieces": 0,
-  "worst_gap_min": 2.4,
-  "old_rule_actual_profit": 25.9,
+  "worst_gap_min": 3.2,
+  "old_rule_actual_profit": -188.7,
   "stops": [
    {
-    "customer": "Lakewood Perk",
-    "planned": "6:04",
-    "actual": "6:02",
-    "fresh": 24,
-    "pieces": 24,
+    "customer": "Cedar Springs Cafe",
+    "planned": "5:43",
+    "actual": "5:43",
+    "fresh": 30,
+    "pieces": 30,
     "refused": 0
    },
    {
     "customer": "M Street Morning",
-    "planned": "6:17",
-    "actual": "6:18",
-    "fresh": 18,
-    "pieces": 18,
+    "planned": "6:15",
+    "actual": "6:15",
+    "fresh": 24,
+    "pieces": 24,
+    "refused": 0
+   },
+   {
+    "customer": "Greenville Grounds",
+    "planned": "6:26",
+    "actual": "6:27",
+    "fresh": 30,
+    "pieces": 30,
     "refused": 0
    },
    {
     "customer": "Ellum Grind",
-    "planned": "6:33",
-    "actual": "6:33",
-    "fresh": 18,
-    "pieces": 18,
-    "refused": 0
-   },
-   {
-    "customer": "Cedars Roastery",
-    "planned": "6:45",
+    "planned": "6:44",
     "actual": "6:44",
-    "fresh": 24,
-    "pieces": 24,
+    "fresh": 36,
+    "pieces": 36,
     "refused": 0
    },
    {
     "customer": "Groves Coffee",
     "planned": "7:00",
     "actual": "6:59",
-    "fresh": 30,
-    "pieces": 30,
+    "fresh": 36,
+    "pieces": 36,
     "refused": 0
    },
    {
-    "customer": "Victory Desk Cowork",
-    "planned": "7:13",
-    "actual": "7:12",
-    "fresh": 30,
-    "pieces": 30,
+    "customer": "Bishop Bean",
+    "planned": "7:15",
+    "actual": "7:14",
+    "fresh": 36,
+    "pieces": 36,
     "refused": 0
    },
    {
-    "customer": "Main Street Law Breakfast",
-    "planned": "8:11",
-    "actual": "8:11",
-    "fresh": 42,
-    "pieces": 42,
+    "customer": "Harwood Clinic Staff Room",
+    "planned": "7:35",
+    "actual": "7:38",
+    "fresh": 48,
+    "pieces": 60,
+    "refused": 0
+   },
+   {
+    "customer": "Uptown Commons Cowork",
+    "planned": "7:50",
+    "actual": "7:53",
+    "fresh": 24,
+    "pieces": 24,
     "refused": 0
    }
   ]
@@ -787,23 +668,23 @@
   },
   {
    "week": "2026-11-09",
-   "mornings": 4,
-   "planner_profit": 217.94,
-   "old_rule_profit": -7.22,
+   "mornings": 5,
+   "planner_profit": 251.62,
+   "old_rule_profit": -43.52,
    "planner_fresh": 0.955,
-   "old_rule_fresh": 0.241,
+   "old_rule_fresh": 0.206,
    "worst_gap": 2.0,
-   "overpromise": 19.87,
-   "planner_margin": 0.414,
-   "old_rule_margin": -0.021
+   "overpromise": 16.83,
+   "planner_margin": 0.443,
+   "old_rule_margin": -0.137
   }
  ],
  "customers": [
   {
    "customer": "White Rock Brew",
    "type": "cafe",
-   "orders": 47,
-   "declined": 20,
+   "orders": 48,
+   "declined": 21,
    "avg_pieces": 26,
    "price": 2.75,
    "opens": "7:00",
@@ -814,7 +695,7 @@
   {
    "customer": "Cedar Springs Cafe",
    "type": "cafe",
-   "orders": 33,
+   "orders": 34,
    "declined": 7,
    "avg_pieces": 27,
    "price": 2.7,
@@ -838,9 +719,9 @@
   {
    "customer": "Uptown Commons Cowork",
    "type": "cowork",
-   "orders": 32,
+   "orders": 33,
    "declined": 0,
-   "avg_pieces": 22,
+   "avg_pieces": 23,
    "price": 2.6,
    "opens": "7:30",
    "advice": [
@@ -862,7 +743,7 @@
   {
    "customer": "Greenville Grounds",
    "type": "cafe",
-   "orders": 36,
+   "orders": 37,
    "declined": 5,
    "avg_pieces": 26,
    "price": 2.75,
@@ -872,7 +753,7 @@
   {
    "customer": "Ellum Grind",
    "type": "cafe",
-   "orders": 51,
+   "orders": 52,
    "declined": 3,
    "avg_pieces": 29,
    "price": 2.75,
@@ -882,7 +763,7 @@
   {
    "customer": "Bishop Bean",
    "type": "cafe",
-   "orders": 30,
+   "orders": 31,
    "declined": 2,
    "avg_pieces": 30,
    "price": 2.85,
@@ -892,11 +773,21 @@
   {
    "customer": "Groves Coffee",
    "type": "cafe",
-   "orders": 20,
+   "orders": 21,
    "declined": 2,
    "avg_pieces": 30,
    "price": 2.75,
    "opens": "7:00",
+   "advice": []
+  },
+  {
+   "customer": "Lakewood Perk",
+   "type": "cafe",
+   "orders": 50,
+   "declined": 2,
+   "avg_pieces": 28,
+   "price": 2.9,
+   "opens": "6:00",
    "advice": []
   },
   {
@@ -910,21 +801,11 @@
    "advice": []
   },
   {
-   "customer": "Lakewood Perk",
-   "type": "cafe",
-   "orders": 49,
-   "declined": 1,
-   "avg_pieces": 28,
-   "price": 2.9,
-   "opens": "6:00",
-   "advice": []
-  },
-  {
    "customer": "Harwood Clinic Staff Room",
    "type": "office",
-   "orders": 22,
+   "orders": 23,
    "declined": 0,
-   "avg_pieces": 47,
+   "avg_pieces": 48,
    "price": 3.1,
    "opens": "7:30",
    "advice": []
@@ -932,7 +813,7 @@
   {
    "customer": "M Street Morning",
    "type": "cafe",
-   "orders": 33,
+   "orders": 34,
    "declined": 0,
    "avg_pieces": 29,
    "price": 2.8,
@@ -951,97 +832,97 @@
   }
  ],
  "measures": {
-  "mornings": 59,
+  "mornings": 60,
   "first_day": "2026-08-21",
-  "last_day": "2026-11-12",
-  "profit_per_morning_planner": 255.58,
-  "profit_per_morning_old_rule": 25.39,
-  "profit_uplift": 9.0652,
-  "mornings_planner_won": 59,
-  "fresh_share_planner": 0.9448,
-  "fresh_share_old_rule": 0.3227,
+  "last_day": "2026-11-13",
+  "profit_per_morning_planner": 257.76,
+  "profit_per_morning_old_rule": 21.82,
+  "profit_uplift": 10.8107,
+  "mornings_planner_won": 60,
+  "fresh_share_planner": 0.9451,
+  "fresh_share_old_rule": 0.3182,
   "worst_gap_before": 2.0,
   "worst_gap_after": 2.0,
   "median_gap_before": 1.0,
   "median_gap_after": 1.0,
-  "planned_vs_actual_profit": 1415.46,
+  "planned_vs_actual_profit": 1420.16,
   "overpromise_per_morning_before": 52.08,
-  "overpromise_per_morning_after": 14.13,
+  "overpromise_per_morning_after": 13.77,
   "refused_pieces_before": 150,
   "refused_pieces_after": 66,
-  "profit_gain_per_morning": 230.18,
+  "profit_gain_per_morning": 235.93,
   "business": {
    "planner": {
     "per_morning": {
-     "pieces": 219.36,
-     "refused_pieces": 6.31,
-     "list_sales": 616.25,
-     "markdowns": 26.55,
-     "spoilage": 17.85,
-     "net_sales": 571.85,
-     "cogs": 114.2,
-     "gross_profit": 457.65,
-     "run_cost": 202.07,
-     "contribution": 255.58
+     "pieces": 220.3,
+     "refused_pieces": 6.2,
+     "list_sales": 618.97,
+     "markdowns": 26.85,
+     "spoilage": 17.55,
+     "net_sales": 574.57,
+     "cogs": 114.69,
+     "gross_profit": 459.88,
+     "run_cost": 202.12,
+     "contribution": 257.76
     },
     "ratios": {
-     "gross_margin": 0.8003,
-     "contribution_margin": 0.4469,
-     "price_realisation": 0.928,
-     "spoilage_rate": 0.0287,
-     "sales_per_kolache": 2.607,
-     "cost_per_kolache": 1.4418,
-     "contribution_per_kolache": 1.1651,
-     "break_even_kolaches": 96.8547
+     "gross_margin": 0.8004,
+     "contribution_margin": 0.4486,
+     "price_realisation": 0.9283,
+     "spoilage_rate": 0.0281,
+     "sales_per_kolache": 2.6081,
+     "cost_per_kolache": 1.4381,
+     "contribution_per_kolache": 1.17,
+     "break_even_kolaches": 96.824
     },
     "losing_mornings": 0,
     "worst_morning": 68.92,
     "best_morning": 464.2,
     "oven_mix": {
      "small": 10,
-     "medium": 49,
+     "medium": 50,
      "large": 0
     }
    },
    "old_rule": {
     "per_morning": {
-     "pieces": 217.73,
-     "refused_pieces": 50.03,
-     "list_sales": 610.7,
-     "markdowns": 97.91,
-     "spoilage": 141.1,
-     "net_sales": 371.7,
-     "cogs": 113.36,
-     "gross_profit": 258.34,
-     "run_cost": 232.95,
-     "contribution": 25.39
+     "pieces": 218.4,
+     "refused_pieces": 51.8,
+     "list_sales": 612.78,
+     "markdowns": 97.22,
+     "spoilage": 146.25,
+     "net_sales": 369.32,
+     "cogs": 113.71,
+     "gross_profit": 255.61,
+     "run_cost": 233.79,
+     "contribution": 21.82
     },
     "ratios": {
-     "gross_margin": 0.695,
-     "contribution_margin": 0.0683,
-     "price_realisation": 0.6086,
-     "spoilage_rate": 0.2298,
-     "sales_per_kolache": 1.7072,
-     "cost_per_kolache": 1.5905,
-     "contribution_per_kolache": 0.1166,
-     "break_even_kolaches": 196.3285
+     "gross_margin": 0.6921,
+     "contribution_margin": 0.0591,
+     "price_realisation": 0.6027,
+     "spoilage_rate": 0.2372,
+     "sales_per_kolache": 1.691,
+     "cost_per_kolache": 1.5911,
+     "contribution_per_kolache": 0.0999,
+     "break_even_kolaches": 199.7533
     },
-    "losing_mornings": 28,
+    "losing_mornings": 29,
     "worst_morning": -194.68,
     "best_morning": 420.85,
     "oven_mix": {
      "small": 0,
-     "medium": 59,
+     "medium": 60,
      "large": 0
     }
    },
    "per_year": {
     "mornings": 250,
-    "planner_contribution": 63895,
-    "old_rule_contribution": 6348,
-    "gain": 57548,
-    "net_sales_gain": 50038,
-    "leakage_saved": 48652
+    "planner_contribution": 64440,
+    "old_rule_contribution": 5455,
+    "gain": 58985,
+    "net_sales_gain": 51313,
+    "leakage_saved": 49768
    }
   },
   "planning_time": {
@@ -1070,12 +951,17 @@
      "day": "2026-11-13",
      "minutes": 2.2,
      "how": "measured: cleaning started -> Rosa approved"
+    },
+    {
+     "day": "2026-11-16",
+     "minutes": 4.7,
+     "how": "measured: cleaning started -> Rosa approved"
     }
    ],
-   "counted": 4,
-   "measured": 1,
-   "median_min": 1.9500000000000002,
-   "slowest_min": 4.1,
+   "counted": 5,
+   "measured": 2,
+   "median_min": 2.2,
+   "slowest_min": 4.7,
    "target_min": 5,
    "by_hand_estimate_min": 45
   },
@@ -1088,8 +974,8 @@
  },
  "calendar": {
   "first": "2026-08-21",
-  "next": "2026-11-13",
-  "last": "2026-11-12",
+  "next": "2026-11-16",
+  "last": "2026-11-13",
   "days": [
    {
     "date": "2026-08-21",
@@ -1624,8 +1510,17 @@
    },
    {
     "date": "2026-11-13",
-    "status": "approved",
+    "status": "done",
     "planned_profit": 391.04,
+    "actual_profit": 386.34,
+    "old_rule_actual_profit": -188.7,
+    "actual_fresh": 0.957,
+    "refused_pieces": 0
+   },
+   {
+    "date": "2026-11-16",
+    "status": "approved",
+    "planned_profit": 154.25,
     "actual_profit": null,
     "old_rule_actual_profit": null,
     "actual_fresh": null,
