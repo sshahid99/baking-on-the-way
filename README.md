@@ -51,6 +51,8 @@ python checks/verify_plan.py 2026-11-09
 python -m bakery export && python checks/validate_site.py
 python -m bakery approve 2026-11-09 && python -m bakery export
 ```
+**New order sheets** after Nov 13 (never overwrites a raw file): `python -m bakery generate --night 2026-11-18`.
+
 **4. Let the morning happen** (stand-in for the real van): `python -m bakery drive 2026-11-09`
 writes `data/raw/logs/log_2026-11-09.csv`, which you pass to the next night's `/plan-run`.
 
@@ -59,7 +61,7 @@ writes `data/raw/logs/log_2026-11-09.csv`, which you pass to the next night's `/
 **Checks:** `python -m pytest -q tests` · `python checks/measures.py` (the three goals) ·
 `python checks/evaluate.py` (small evaluation, 6 cases).
 
-### Optional: cloud MySQL (not used; see decisions.md S1b)
+### Optional: cloud MySQL (not used; see decisions.md S1b, S1c)
 Create a free MySQL service on Aiven, then put this in a file named `.env` (git-ignored):
 ```
 DATABASE_URL=mysql://avnadmin:PASSWORD@HOST:PORT/defaultdb?ssl-mode=REQUIRED
@@ -67,12 +69,27 @@ DB_SSL_CA=C:/path/to/ca.pem     # optional, Aiven's CA certificate
 ```
 Every command then reads and writes the cloud database instead (run `setup` and `backfill` once).
 
-## Results so far (55 simulated mornings, `python checks/measures.py`)
+## Results so far (61 simulated mornings, `python checks/measures.py`, refreshed 2026-11-28)
 | Goal | Target | Result |
 |---|---|---|
-| Profit per morning vs Rosa's rule of thumb | +15% | **+$231/morning** ($258 vs $28), better on 55/55 mornings |
-| Kolaches delivered < 15 min from the oven | ≥ 85% | **94%** (old way 33%) |
-| Worst-stop arrival error after learning | ≤ 5 min | **1.5 min** (2.0 in the first 10 mornings); the plan's profit over-promise fell from $52 to $11/morning |
+| Profit per morning vs Rosa's rule of thumb | +15% | **+$233/morning** ($256 vs $22), better on 61/61 mornings |
+| Kolaches delivered < 15 min from the oven | ≥ 85% | **95%** (old way 32%) |
+| Worst-stop arrival error after learning | ≤ 5 min | **2.0 min**; the plan's profit over-promise fell from $52 to $15/morning |
+
+Full figures: `output/report.md` (PDF: `output/Doyle_Shahid_Report.pdf`, rebuilt with `python checks/build_report.py --pdf`).
+
+## Proof it works
+- **Run logs:** `work/runs/<date>-trace.md`, one per morning. The live `/plan-run`s (Nov 9–13, 16, 17) have a
+  "Steps 3-7" section: which agent did each step, the reviewer's verdict, Rosa's answer, the dashboard check.
+- **Dashboard screenshot after each full run:** `work/runs/2026-11-16-dashboard.png`, `work/runs/2026-11-17-dashboard.png`
+  (taken by the Chrome DevTools MCP in step 7b).
+- **What one run put in the database:** `python checks/show_run.py 2026-11-17`.
+
+## MCP server: Chrome DevTools MCP
+Configured in `.mcp.json` (project scope, usage statistics off; needs Node.js and Chrome). Claude Code asks
+you to approve it the first time; check with `/mcp`. In `/plan-run` step 7b it opens the dashboard at phone
+size, checks the date and decision match the plan, saves the screenshot and logs console errors (decisions S12).
 
 ## Layout
 See `AGENTS.md` ("Where things are"). Decisions: `decisions.md`. Context log: `work/context-log.md`.
+Presentation: `notes/presentation.md` (script) and `notes/Doyle_Shahid_Presentation.pptx` (4 slides).

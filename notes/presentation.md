@@ -17,9 +17,9 @@ below points to a file, so when someone asks "how do you know?", open the file i
       `python -m bakery clean tests/eval_cases/orders_2026-12-03.csv`
 - [ ] Dashboard open in a browser at http://localhost:8000 (run `python -m http.server -d docs 8000`
       first), on Tuesday, Nov 17, or the live link https://sshahid99.github.io/baking-on-the-way/
-- [ ] The database open, to show what went in: e.g. the SQLite extension in VS Code on `output/bakery.db`,
-      table `runs`, filter `delivery_date = '2026-11-17'`
-- [ ] Optional: up to 4 slides (pitch, diagram, two decisions)
+- [ ] To show what went into the database, a second terminal with this typed: `python checks/show_run.py 2026-11-17`
+      (prints the runs, orders and stops rows for that morning; read-only)
+- [ ] Slides: `notes/Doyle_Shahid_Presentation.pptx` (4 slides: pitch, diagram, decision 1, decision 2; speaker notes on each)
 
 ## The script
 
@@ -57,7 +57,7 @@ Walk the tabs left to right, about 20 seconds each:
 4. **Reviewer** (tab 3): "PASS. It recomputed $278.84 on its own and hand-checked the oldest tray.
    It also raised two concerns: the old-way figure, and three stops planned 10 to 13 minutes late."
 5. **Rosa approved**: the log line with "7.0 min after cleaning".
-6. **Database:** the `runs` row for Nov 17: expected_profit 278.83, status approved.
+6. **Database:** run `python checks/show_run.py 2026-11-17`: the planner row says approved, $278.83, with 9 orders (Knox Kettle declined with its reason), 8 stops and 23 tray loads.
 7. **Dashboard:** "$279, rent the medium oven, leave at 5:40, say no to 1 order. That's the same
    $279 as the database row and the reviewer's number." Tap "Say no to Knox Kettle" to show the reason
    in Rosa's words. Scroll to the footer: the data date and "What this can't tell you".
