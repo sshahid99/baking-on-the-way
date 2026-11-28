@@ -253,7 +253,7 @@ figcaption { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
 .todo-link[hidden], .open-day[hidden] { display: none; }
 
 /* ---------- tabs (decision S11): run sheet · the business · the old way ---------- */
-.tabs { display: flex; gap: 6px; margin: 14px 0 10px; border-bottom: 2px solid var(--rule); overflow-x: auto; }
+.tabs { display: flex; gap: 6px; margin: 14px 0 10px; border-bottom: 2px solid var(--rule); overflow-x: auto; overflow-y: hidden; }
 .tabs button { flex: 1 0 auto; border: 0; background: none; color: var(--text-secondary); font-weight: 800; padding: 10px 12px 8px;
   border-bottom: 3px solid transparent; margin-bottom: -2px; cursor: pointer; white-space: nowrap; min-height: 44px; }
 .tabs button[aria-selected="true"] { color: var(--text-primary); border-bottom-color: var(--apricot); }

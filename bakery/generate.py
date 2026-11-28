@@ -172,3 +172,20 @@ def main():
             w.writeheader()
             w.writerows(rows)
     print(f"Wrote customers.csv and {N_NIGHTS} order sheets ({delivery_dates()[0]} .. {LAST_DELIVERY}), seed {SEED}")
+
+
+def add_night(date_str: str):
+    """Add one NEW order sheet after the original 60 (decisions D7). Raw files are never edited:
+    refuses if the file already exists. Seeded by SEED + the date, so anyone gets the same file."""
+    day = dt.date.fromisoformat(date_str)
+    if day <= LAST_DELIVERY or day.weekday() >= 5 or day in HOLIDAYS:
+        raise SystemExit(f"{day} is not a weekday delivery date after {LAST_DELIVERY}; nothing written.")
+    path = config.RAW_ORDERS / f"orders_{day.isoformat()}.csv"
+    if path.exists():
+        raise SystemExit(f"{path.name} already exists; raw files are never overwritten. Nothing written.")
+    rows = night_orders(day, random.Random(SEED * 100000 + day.toordinal()))
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+    print(f"Wrote {path.name}: {len(rows)} rows (seed {SEED} + date)")

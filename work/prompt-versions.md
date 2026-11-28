@@ -21,6 +21,14 @@ and the course requires a person to approve before anything is published.
 Harmless that time (the stop rule lives in code), but a prompt that reads wrong will mislead a fresh agent.
 **Change:** "$1" written as "one dollar". Lesson: in command files, never write `$` + digit as text.
 
+### v3 (2026-11-28): Chrome DevTools MCP checks the dashboard
+**Why:** the course requires an MCP server doing a real job, and the brief asks for a dashboard
+screenshot after each full run. Before, nothing looked at the page Rosa actually reads after export.
+**Change:** new step 7b: serve `docs/`, open it with the chrome-devtools MCP at phone size, check the
+header date and decision line match the plan (wrong = STOP, no commit), save
+`work/runs/<date>-dashboard.png`, note console errors in the trace. `git add docs/data` (was only
+`dashboard.json`, which missed the new day file). Tools list now names the chrome-devtools tools.
+
 ## `plan-reviewer` subagent (`.claude/agents/plan-reviewer.md`)
 
 ### v1 (2026-11-18): first version

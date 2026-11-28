@@ -7,7 +7,9 @@ from . import config
 def main():
     ap = argparse.ArgumentParser(prog="python -m bakery", description="Baking on the way: morning run planner")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("generate", help="(re)create the fictional customers and 60 order sheets, seed 4336")
+    g = sub.add_parser("generate", help="(re)create the fictional customers and 60 order sheets, seed 4336")
+    g.add_argument("--night", default=None,
+                   help="add ONE new order sheet for this delivery date (YYYY-MM-DD); never overwrites (D7)")
     r = sub.add_parser("roads", help="build the drive-time matrix from OpenStreetMap (fallback: straight line x1.3)")
     r.add_argument("--fallback", action="store_true")
     sub.add_parser("prices", help="fetch BLS flour/egg/butter prices (public API, no key)")
@@ -29,7 +31,7 @@ def main():
 
     if args.cmd == "generate":
         from . import generate
-        generate.main()
+        generate.add_night(args.night) if args.night else generate.main()
     elif args.cmd == "roads":
         from . import geo
         geo.build_matrix(force_fallback=args.fallback)
