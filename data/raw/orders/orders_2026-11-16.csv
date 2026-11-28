@@ -1,0 +1,13 @@
+order_id,customer,address,wanted_by,item,quantity,agreed_price,submitted_at,notes
+O1116-03,Lakewood Perk,6334 La Vista Dr,6:30,cream cheese kolache,18,2.90,2026-11-15 17:52,
+O1116-05,Groves Coffee,3011 Gulden Ln,7:30,peach kolache,12,2.75,2026-11-15 19:33,extra napkins
+O1116-07,White Rock Brew,7324 Gaston Ave,7:15,cream cheese kolache,12,2.75,2026-11-15 18:31,
+O1116-04,Cedar Springs Cafe,3902 Cedar Springs Rd,6:00,peach kolache,12,2.70,2026-11-15 16:39,
+O1116-05,Groves Coffee,3011 Gulden Ln,7:30,cream cheese kolache,12,2.75,2026-11-15 19:33,extra napkins
+O1116-02,Uptown Commons Cowork,2401 McKinney Ave,7:45,ham-cheese klobasnek,18,2.60,2026-11-15 20:18,extra napkins
+O1116-06,Cedars Roastery,1110 S Lamar St,6:45,cream cheese kolache,18,2.65,2026-11-15 15:37,
+O1116-08,Legacy Plano Coffee,"5800 Legacy Dr, Plano",7:00,peach kolache,12,2.75,2026-11-15 17:07,
+O1116-01,Ellum Grind,2715 Elm St,7:00,sausage-jalapeno klobasnek,24,2.75,2026-11-15 20:27,extra napkins
+O1116-07,White Rock Brew,7324 Gaston Ave,7:15,apricot kolache,12,2.75,2026-11-15 18:31,
+O1116-04,Cedar Springs Cafe,3902 Cedar Springs Rd,6:00,sausage-jalapeno klobasnek,12,2.70,2026-11-15 16:39,
+O1116-08,Legacy Plano Coffee,"5800 Legacy Dr, Plano",7:00,sausage-jalapeno klobasnek,12,2.75,2026-11-15 17:07,

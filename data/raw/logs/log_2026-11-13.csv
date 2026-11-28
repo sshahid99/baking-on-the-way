@@ -1,0 +1,13 @@
+run_date,stop_seq,customer_id,customer,planned_arrival,actual_arrival,actual_departure,pieces_delivered,status,gps
+2026-11-13,0,DEPOT,Kitchen,,,5:40,0,left kitchen,ok
+2026-11-13,1,C09,Cedar Springs Cafe,5:43,5:43,6:08,30,delivered,ok
+2026-11-13,2,C12,M Street Morning,6:15,6:15,6:23,24,delivered,ok
+2026-11-13,3,C04,Greenville Grounds,6:26,6:27,6:38,30,delivered,ok
+2026-11-13,3,C04,Greenville Grounds,6:26,6:27,6:38,30,delivered,ok
+2026-11-13,4,C01,Ellum Grind,6:44,6:44,6:52,36,delivered,ok
+2026-11-13,4,C01,Ellum Grind,6:44,6:44,6:52,36,delivered,ok
+2026-11-13,5,C10,Groves Coffee,7:00,6:59,7:08,36,delivered,ok
+2026-11-13,6,C02,Bishop Bean,7:15,,,36,delivered,no signal
+2026-11-13,7,C13,Harwood Clinic Staff Room,7:35,7:38,7:46,60,delivered,ok
+2026-11-13,8,C03,Uptown Commons Cowork,7:50,7:53,8:01,24,delivered,ok
+2026-11-13,9,DEPOT,Kitchen,8:03,8:06,,0,back at kitchen,ok
