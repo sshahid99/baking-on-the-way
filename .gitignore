@@ -9,3 +9,14 @@ output/plans/
 cache/
 output/_report.html
 output/measures.json
+
+# Anything that may hold secrets or personal settings (never commit)
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets/
+.claude/settings.local.json
+.mcp.local.json
