@@ -8,3 +8,4 @@ output/clean/
 output/plans/
 cache/
 output/_report.html
+output/measures.json
