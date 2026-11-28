@@ -1,7 +1,7 @@
 """Keep the final report up to date: refresh its numbers, optionally make the PDF.
 
     python checks/build_report.py          -> refreshes the auto blocks in output/report.md
-    python checks/build_report.py --pdf    -> also writes output/Doyle_Shahid_Final.pdf (needs Chrome or Edge)
+    python checks/build_report.py --pdf    -> also writes output/Doyle_Shahid_Report.pdf (needs Chrome or Edge)
 
 Only text between  <!-- auto:NAME -->  and  <!-- /auto:NAME -->  is rewritten. Everything else in
 report.md is yours and is never touched. Numbers come from the database (checks/measures.py) and
@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 REPORT = ROOT / "output" / "report.md"
-PDF = ROOT / "output" / "Doyle_Shahid_Final.pdf"
+PDF = ROOT / "output" / "Doyle_Shahid_Report.pdf"
 
 
 def block_measures():
@@ -89,12 +89,13 @@ def planning_row(m):
     p = m["planning_time"]
     if not p["counted"]:
         return "| Planning time, order sheet to Rosa's approval | < 5 min | no live runs timed yet | ~45 min by hand (our estimate, not measured) | – |"
-    ok = "met" if m["targets"]["planning_under_5min"] else "**not met**"
+    ok = ("met on every run" if m["targets"]["planning_under_5min"]
+          else f"**not met** on every run: the slowest took {p['slowest_min']:.1f} min")
     rec = p["counted"] - p["measured"]
     how = f"{p['measured']} measured" + (f", {rec} reconstructed from git, see decisions G4" if rec else "")
     return (f"| Planning time, order sheet to Rosa's approval (live `/plan-run`s) | < 5 min | median {p['median_min']:.1f} min, "
             f"slowest {p['slowest_min']:.1f} min over {p['counted']} runs ({how}) | ~{p['by_hand_estimate_min']} min by hand "
-            f"(our estimate, not measured) | {ok} on every run |")
+            f"(our estimate, not measured) | {ok} |")
 
 
 def block_runs():
@@ -175,7 +176,7 @@ def find_browser():
 def pdf():
     import markdown
     body = markdown.markdown(REPORT.read_text(encoding="utf-8"), extensions=["tables", "fenced_code", "toc"])
-    html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Doyle_Shahid_Final</title><style>
+    html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Doyle_Shahid_Report</title><style>
     @page {{ size: Letter; margin: 0.8in 0.75in; }}
     body {{ font: 10.5pt/1.45 Georgia, serif; color: #111; }}
     h1 {{ font-size: 20pt; }} h2 {{ font-size: 14pt; page-break-before: always; border-bottom: 1px solid #ccc; }}
