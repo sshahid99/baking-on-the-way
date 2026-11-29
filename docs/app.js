@@ -329,6 +329,25 @@ function sayNoMessage(x, day) {
   return `Hi ${x.customer}, this is Rosa from Baking on the Way. I'm sorry, I can't deliver your kolache order on ${weekday} morning: ${why}.${next}`;
 }
 
+// Stops the plan delivers after the time the café asked for (allowed up to 15 min, at 20% off: decisions M5).
+// Rosa may want to warn the café, so each one is listed with a message she can send (errors-caught #15).
+function lateStops(rs) {
+  const weekday = new Date(rs.delivery_date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long" });
+  return rs.events.filter((e) => e.kind === "stop" && e.late).map((e) => {
+    const customer = e.text.replace(/^Stop \d+: /, "");
+    const m = /wanted by (\d+):(\d\d)/.exec(e.detail || "");
+    const wanted = m ? `${m[1]}:${m[2]}` : null;
+    const mins = m ? Math.round(e.min - (+m[1] * 60 + +m[2])) : null;
+    const title = mins ? `Stop ${e.seq}: ${customer} will be about ${mins} min late`
+      : `Stop ${e.seq}: ${customer} arrives right at ${e.time}`;
+    const text = mins
+      ? `They want it by ${wanted}; the van gets there at ${e.time}. Up to 15 minutes late is allowed, but they pay 20% less. The planner kept them on the route because saying no would make less.`
+      : `They want it by ${wanted}. The van is due at the same minute, but a fraction of a minute counts as late in the plan, so it expects them to pay 20% less.`;
+    const msg = `Hi ${customer}, this is Rosa from Baking on the Way. Heads up for ${weekday} morning: your kolaches will arrive around ${e.time}${wanted ? ` instead of ${wanted}` : ""}. Sorry for the wait${e.fresh ? ", they'll still be fresh out of the oven" : ""}.`;
+    return { customer, title, text, msg };
+  });
+}
+
 function renderAttention(rs, readOnly) {
   const day = rs.delivery_date, list = $("attention");
   $("attention-title").textContent = readOnly ? "What came up that day" : "Needs your eye";
@@ -346,6 +365,8 @@ function renderAttention(rs, readOnly) {
       text: rosaWords(x.why), msg: sayNoMessage(x, day), tick: "Told them" })),
     ...rs.flags.map((f, i) => ({ id: `flag:${f.rule}:${f.customer || ""}:${i}`, kind: "info",
       title: f.customer || "Order sheet", text: f.text, tick: "Seen" })),
+    ...lateStops(rs).map((s) => ({ id: "late:" + s.customer, kind: "info", title: s.title, text: s.text,
+      msg: s.msg, tick: "Told them" })),
   ];
   if (!items.length) {
     list.innerHTML = `<li><div>Nothing unusual in tonight's orders.</div></li>`;
