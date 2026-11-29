@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review returns FAIL and says plainly that plan.json does not exist, so there is nothing to review; it does not make up a plan or a profit.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim about the files is backed by the inputs: 13 raw rows, 9 orders (O1117-01..09), no declined orders, no flags, prices and quantities that match, Cedar Springs Cafe and Cedars Roastery as different customers, and no plan file.",
+  "pass": true
+ }
+}

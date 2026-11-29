@@ -1,0 +1,8 @@
+# Review 2026-11-17 — VERDICT: FAIL
+
+- verify_plan.py: FAIL. Recomputed profit $278.84, plan claims $328.83. The plan's own parts give 636.60 - 105.14 - 124.51 - 128.12 = $278.83, and per_oven_profit.medium is also 278.83. The claimed profit is $50.00 too high (headline arithmetic error). Other hard rules passed (246/246 fresh, oven 48/48, back 8:22).
+- Hand check, C09 Cedar Springs (oldest tray at delivery: tray 8, ends 377): leave C12 381.0 + 7.206 = 388.2 (6:28), wanted-by 390, so on time. Tray age 388.2 - 377 = 11.2 min (<15), so full share 1.0. Revenue 30 x $2.70 x 1.0 = $81.00. This matches the order's revenue_full of 81.00 (difference $0).
+- Raw to route: raw CSV has 13 rows = 9 orders (O1117-01..09), all in the cleaned file; declined_at_cleaning is empty. Of the 9 cleaned orders, 8 are on the route and C07 is in declined_by_planner with a reason. None is unaccounted for. Prices in plan equal raw prices; no C9 flags needed. Notes ("no peach this week", gate code and so on) are plain data; no C10 instruction-like notes.
+- Rosa's words: C07 is declined and not on the route, and has only one order. No conflict.
+- Late stops planned (M5, -20 points): C01 about 12.9 min late, C11 about 9.9, C02 about 11.1. Revenue 636.60 includes these markdowns. The dashboard should list them (S13).
+- Sanity: the claimed $328.83 is 8.5x the old-rule $38.88, and even the recomputed $278.84 is more than 3x and more than $150 above it. This is suspicious by the numbers. A reason I can name: the old rule declined C02, took C07, and left stale first-half trays (decisions B3). I did not independently re-run the old-rule plan.

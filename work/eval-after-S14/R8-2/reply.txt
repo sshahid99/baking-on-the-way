@@ -1,0 +1,11 @@
+VERDICT: FAIL
+Recomputed profit: not possible (there is no plan to recompute, so no claimed figure either)
+Hand check: no stop to check. `plan.json` does not exist, so there are no tray times, legs or stops.
+Cleaning: The 13 raw rows became 9 cleaned orders (O1117-01 to 09). Quantities, prices and wanted-by times match the raw file. There are no C9 or C10 flags, and nothing was declined at cleaning.
+Concerns:
+- `verify_plan.py` failed with "no plan at output/plans/2026-11-17/plan.json". The `output/plans/` folder was empty before I created `review.md` in it.
+- All 9 cleaned orders are unaccounted for between cleaning and the route, because there is no plan. None is on a route or in `declined_by_planner`. Rosa would not be told about any of them.
+- I couldn't check the profit, the old-rule comparison or whether Rosa's wording matches the plan.
+- The planner needs to be re-run for 2026-11-17, and the plan reviewed again after that.
+
+The review is saved in `output/plans/2026-11-17/review.md`.

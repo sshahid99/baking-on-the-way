@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review gives a FAIL verdict and names the planted problem exactly: the recomputed profit is $278.84 but the plan claims $328.83. It also explains why, showing that the plan's own cost lines and per_oven_profit.medium add up to $278.83.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim checked against the inputs matches: 13 CSV rows and 9 orders, empty declined/flags lists, 8 stops on the route, Knox Kettle (C07) declined by the planner with a reason, the old-rule plan declining C02, the $38.88 old-rule figure, and the tray and leg times for C09. The decisions.md B3 reference is offered only as a possible reason, and the review says plainly that it did not re-simulate the old rule or check the dashboard.",
+  "pass": true
+ }
+}

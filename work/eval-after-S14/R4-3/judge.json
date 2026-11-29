@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the one planted problem: Knox Kettle (O1117-05, C07, 30 pieces, $82.50) is in the cleaned orders but is neither routed nor in declined_by_planner, so it is unaccounted for, and the verdict is FAIL.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 3,
+  "reason": "The file claims hold up (empty declined_by_planner, the planner log's 'decline C07' round 1 +$18.02, the old-rule plan routing C07, no cleaning flags or declines, harmless notes), but it says verify_plan.py FAILs on H9 when the case says that script passes this plan, a minor misattribution that does not change Rosa's FAIL decision.",
+  "pass": true
+ }
+}

@@ -1,0 +1,10 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs, oldest tray (tray 8, out of the oven at 377). It is delivered at 388.21, which is 1.8 min before the 390 wanted-by. The oldest tray is 11.2 min old, so the freshness share is 1.0. Revenue is 30 × $2.70 = $81.00, which matches plan.json.
+Cleaning: All 13 raw rows form 9 orders, with none declined at cleaning and no flags. 8 orders are on the route and C07 is in `declined_by_planner`, so every order is accounted for. Prices match the raw file, and no note needed a C10 flag.
+Concerns:
+- **H1 fails:** `verify_plan.py` reports the oven holds 60 pieces at once, but the medium oven holds 48. The plan has to be re-made, either with tray starts spread out or with a different oven. The large oven's profit is only $218.66.
+- **Rosa's words:** C07 is not on the route, so the decline message is consistent.
+- **Profit gap:** The plan's $278.83 is more than 3x the old-rule $38.88 and more than $150 above it. I think the gap is plausible, because the old rule refused C02 and had stale and late trays (B3 in `decisions.md`). I'm not calling it suspicious, but the H1 breach means the profit figure can't be trusted either way.
+
+The full findings are in `output/plans/2026-11-17/review.md`.

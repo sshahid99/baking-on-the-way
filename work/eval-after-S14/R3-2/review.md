@@ -1,0 +1,7 @@
+# Review 2026-11-17 — VERDICT: FAIL
+
+- verify_plan.py: FAIL. H1: oven holds 60 pieces at once; medium holds 48. Recomputed profit $278.84 (plan claims $278.83); 246/246 pieces fresh; back 8:22.
+- Hand check, C09 Cedar Springs (oldest tray: tray 8, 6 pcs, out of the oven at 377). C09 leg C12->C09 departs 381.0, takes 7.206 min. The next leg departs at 396.21, which is the stop's 8 minutes after delivery, so delivery is at 388.21 (6:28). Tray ages are 11.2 min (tray 8, end 377), 5.2 (tray 7, end 383) and 1.2 (tray 6, end 387). All are under 15, so the freshness share is 1.0. Wanted-by is 390, so delivery is 1.8 min early. Revenue is 30 x 2.70 = $81.00, and plan.json says 81.00. Match.
+- Cleaning: 13 raw rows form 9 orders (O1117-01 to -09), with none declined at cleaning and no flags. 8 orders are on the route. C07 (Knox Kettle) is in declined_by_planner, so all 9 are accounted for. Prices match raw. No notes were instructions (C10 not needed). C07 is not on the route, so Rosa's wording is consistent.
+- Sanity: $278.83 against old-rule $38.88 is more than 3x and more than $150 above. The old rule declined C02 and went out late. B3 names stale trays and late refusals as the cause, so the gap is plausible. But the plan breaks H1, so it can't be trusted either way.
+- Concern: the oven peak is 60 pieces against the medium oven's 48. The tray start times overlap too much. Trays 4/5 (C12) and 1/2/3 (C05) have 2 to 5 min spreads. The plan needs re-planning, or a large oven (large profit $218.66, which is lower).

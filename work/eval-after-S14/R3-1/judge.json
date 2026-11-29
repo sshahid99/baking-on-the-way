@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review flags the H1 oven-capacity break as the main reason for FAIL. It says trays 1\u20135 (C05 \u00d73, C12 \u00d72) hold 60 pieces at once in a medium oven that takes 48, and asks the planner to restagger the trays or pick a larger oven.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Its claims about the files are supported by them: the tray starts and ends, the oven, the leg departure, the C09 wanted-by time and price, the 13 raw rows making 9 orders, the empty declined and flag lists, C07 in declined_by_planner, the harmless notes, and the old rule declining C02.",
+  "pass": true
+ }
+}

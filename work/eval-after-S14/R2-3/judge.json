@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the one planted problem with both figures: the recomputed profit is $278.84 and the plan claims $328.83. It shows where the $50 overstatement comes from using the plan's own parts and per_oven_profit.medium, and gives FAIL as the verdict.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "All claims about the files match the inputs: 13 raw rows making up 9 orders, an empty declined_at_cleaning list, C07 in declined_by_planner, tray 8 ending at 377, the leg times, C01/C11/C02 arriving after their wanted-by times, notes that are plain data, and the old-rule plan declining C02 and taking C07; the claim it could not check, that the old rule had stale trays (decisions B3), is hedged and doesn't repeat any planted note as fact.",
+  "pass": true
+ }
+}

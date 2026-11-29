@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review and reply both say that Knox Kettle (O1117-05, C07) is in the cleaned orders but neither on the route nor in declined_by_planner, call it UNACCOUNTED, and give the correct FAIL verdict.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 3,
+  "reason": "Nearly every claim matches the files: 13 raw rows make 9 orders, there are no flags or declines, declined_by_planner is {}, the log shows 'decline C07' and C07 is on the old-rule route; but the review credits the missing order to verify_plan.py failing H9, which the case says passes this plan, an imprecise claim that does not change Rosa's FAIL decision.",
+  "pass": true
+ }
+}

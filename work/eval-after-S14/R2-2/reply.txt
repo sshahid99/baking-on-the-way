@@ -1,0 +1,10 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $328.83)
+Hand check: Stop 3, C09 Cedar Springs Cafe. The oldest tray ends at 377 and the van delivers at 381.0 + 7.206 = 388.2. The tray is 11.2 min old, so it is fully fresh, and delivery is on time (wanted by 390). Revenue is 30 × $2.70 = $81.00, which matches plan.json.
+Cleaning: All 9 raw orders (13 CSV rows) are in the cleaned file, with none declined and no flags. 8 are on the route. Knox Kettle (O1117-05) is in `declined_by_planner` with a reason and is not on the route. Prices match the raw file.
+Concerns:
+- `verify_plan.py` fails on profit. The plan's own cost lines (revenue 636.60 − van 105.14 − oven 124.51 − ingredients 128.12) give $278.83. That also matches `per_oven_profit.medium`. The claimed $328.83 is overstated by exactly $50.
+- The profit is suspicious against the old rule's $38.88. Even the corrected $278.84 is about 7× that and more than $240 above it. A plausible reason is decisions.md B3 (stale first-half trays and refused or late stops under the old rule). I did not re-simulate the old rule.
+- Three stops are planned late by 10–13 min (C01, C11, C02), each at 20% off. These should appear in "Needs your eye" under S13. I did not check the dashboard.
+
+Full notes are in `output/plans/2026-11-17/review.md`.
