@@ -55,7 +55,9 @@ R1, R2 and R7 were identical all three times. The steps (M4, M5) never changed. 
 
 We learned the importance of reviewing cases manually to ensure human-in-the-loop interventions. Checking the scripts and judge showed how impressive agentic processes can be, but we would not trust them unchecked.
 
-✍ *TEAM, about 170 more words: which metric told you the most, what the cases still miss, and what must pass before a new version goes live. Cite case IDs.*
+M2 told us the most, because it showed whether the reviewer understood the reason why things had failed (R4 run 2 scored 2: it noticed the dropped order but did not treat it as the reason to fail). The cases still miss a lot: there were only two injection cases (R5, R7), and the planner itself did not end up being tested.
+
+✍ *TEAM, about 125 more words: what must pass before a new version goes live, and anything else you learned. Cite case IDs.*
 
 ## AI-use statement
 
