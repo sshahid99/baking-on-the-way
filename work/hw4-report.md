@@ -59,7 +59,7 @@ M2 told us the most, because it showed whether the reviewer understood the reaso
 
 If a business relied on the reviewer, then for a new version to go live we would want PASS to be accurate. For example, R4 gave PASS in one of the three runs, but after we fixed things (rule S14) it failed 3 of 3, as it should. Passing claims need to be correct based on the evidence given.
 
-✍ *TEAM, about 50 more words to reach 200.*
+In R6 the judge noticed a small tray-time slip that we missed. When checking results, it is key to pay close attention rather than briefly glancing over the material, as it would defeat the human-in-the-loop aspect if close attention is not given. So we would not say we do not trust our checking; this highlights the importance of really paying close attention to what the results are when human-in-the-loop verification is needed.
 
 ## AI-use statement
 
