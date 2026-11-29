@@ -1,0 +1,183 @@
+{
+ "delivery_date": "2026-11-17",
+ "source_file": "orders_2026-11-17.csv",
+ "raw_rows": 13,
+ "orders": [
+  {
+   "order_id": "O1117-01",
+   "customer_id": "C01",
+   "customer": "Ellum Grind",
+   "opens_at": 390,
+   "wanted_by": 390,
+   "lines": [
+    {
+     "item": "cream cheese kolache",
+     "qty": 36,
+     "price": 2.75
+    }
+   ],
+   "submitted_at": "2026-11-16 19:18",
+   "pieces": 36,
+   "revenue_full": 99.0
+  },
+  {
+   "order_id": "O1117-02",
+   "customer_id": "C02",
+   "customer": "Bishop Bean",
+   "opens_at": 420,
+   "wanted_by": 420,
+   "lines": [
+    {
+     "item": "peach kolache",
+     "qty": 30,
+     "price": 2.85
+    }
+   ],
+   "submitted_at": "2026-11-16 20:51",
+   "pieces": 30,
+   "revenue_full": 85.5
+  },
+  {
+   "order_id": "O1117-03",
+   "customer_id": "C05",
+   "customer": "Lakewood Perk",
+   "opens_at": 360,
+   "wanted_by": 360,
+   "lines": [
+    {
+     "item": "sausage-jalapeno klobasnek",
+     "qty": 36,
+     "price": 2.9
+    }
+   ],
+   "submitted_at": "2026-11-16 18:52",
+   "pieces": 36,
+   "revenue_full": 104.4
+  },
+  {
+   "order_id": "O1117-04",
+   "customer_id": "C06",
+   "customer": "Main Street Law Breakfast",
+   "opens_at": 480,
+   "wanted_by": 510,
+   "lines": [
+    {
+     "item": "cream cheese kolache",
+     "qty": 18,
+     "price": 3.0
+    },
+    {
+     "item": "sausage-jalapeno klobasnek",
+     "qty": 24,
+     "price": 3.0
+    }
+   ],
+   "submitted_at": "2026-11-16 20:03",
+   "pieces": 42,
+   "revenue_full": 126.0
+  },
+  {
+   "order_id": "O1117-05",
+   "customer_id": "C07",
+   "customer": "Knox Kettle",
+   "opens_at": 390,
+   "wanted_by": 420,
+   "lines": [
+    {
+     "item": "apricot kolache",
+     "qty": 12,
+     "price": 2.75
+    },
+    {
+     "item": "sausage-jalapeno klobasnek",
+     "qty": 18,
+     "price": 2.75
+    }
+   ],
+   "submitted_at": "2026-11-16 16:51",
+   "pieces": 30,
+   "revenue_full": 82.5
+  },
+  {
+   "order_id": "O1117-06",
+   "customer_id": "C08",
+   "customer": "Victory Desk Cowork",
+   "opens_at": 480,
+   "wanted_by": 510,
+   "lines": [
+    {
+     "item": "sausage-jalapeno klobasnek",
+     "qty": 18,
+     "price": 2.6
+    }
+   ],
+   "submitted_at": "2026-11-16 17:25",
+   "pieces": 18,
+   "revenue_full": 46.8
+  },
+  {
+   "order_id": "O1117-07",
+   "customer_id": "C09",
+   "customer": "Cedar Springs Cafe",
+   "opens_at": 360,
+   "wanted_by": 390,
+   "lines": [
+    {
+     "item": "cream cheese kolache",
+     "qty": 30,
+     "price": 2.7
+    }
+   ],
+   "submitted_at": "2026-11-16 14:38",
+   "pieces": 30,
+   "revenue_full": 81.0
+  },
+  {
+   "order_id": "O1117-08",
+   "customer_id": "C11",
+   "customer": "Cedars Roastery",
+   "opens_at": 390,
+   "wanted_by": 405,
+   "lines": [
+    {
+     "item": "cream cheese kolache",
+     "qty": 18,
+     "price": 2.65
+    },
+    {
+     "item": "sausage-jalapeno klobasnek",
+     "qty": 12,
+     "price": 2.65
+    }
+   ],
+   "submitted_at": "2026-11-16 19:50",
+   "pieces": 30,
+   "revenue_full": 79.5
+  },
+  {
+   "order_id": "O1117-09",
+   "customer_id": "C12",
+   "customer": "M Street Morning",
+   "opens_at": 360,
+   "wanted_by": 375,
+   "lines": [
+    {
+     "item": "sausage-jalapeno klobasnek",
+     "qty": 12,
+     "price": 2.8
+    },
+    {
+     "item": "apricot kolache",
+     "qty": 12,
+     "price": 2.8
+    }
+   ],
+   "submitted_at": "2026-11-16 20:12",
+   "pieces": 24,
+   "revenue_full": 67.2
+  }
+ ],
+ "declined_at_cleaning": [],
+ "flags": [],
+ "cleaned_at": "2026-11-28T22:09:39+00:00"
+}

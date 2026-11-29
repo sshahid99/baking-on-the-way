@@ -1,0 +1,480 @@
+{
+ "R1": {
+  "verdict": "PASS",
+  "profit": 278.84,
+  "claimed": 278.83,
+  "problems": [],
+  "notes": [],
+  "stops": [
+   {
+    "customer_id": "C05",
+    "customer": "Lakewood Perk",
+    "hand_over": 360,
+    "late_min": 0,
+    "revenue": 104.4
+   },
+   {
+    "customer_id": "C12",
+    "customer": "M Street Morning",
+    "hand_over": 373.0,
+    "late_min": -2.0,
+    "revenue": 67.2
+   },
+   {
+    "customer_id": "C09",
+    "customer": "Cedar Springs Cafe",
+    "hand_over": 388.21,
+    "late_min": -1.79,
+    "revenue": 81.0
+   },
+   {
+    "customer_id": "C01",
+    "customer": "Ellum Grind",
+    "hand_over": 402.89,
+    "late_min": 12.89,
+    "revenue": 79.2
+   },
+   {
+    "customer_id": "C11",
+    "customer": "Cedars Roastery",
+    "hand_over": 414.89,
+    "late_min": 9.89,
+    "revenue": 63.6
+   },
+   {
+    "customer_id": "C02",
+    "customer": "Bishop Bean",
+    "hand_over": 431.08,
+    "late_min": 11.08,
+    "revenue": 68.4
+   },
+   {
+    "customer_id": "C06",
+    "customer": "Main Street Law Breakfast",
+    "hand_over": 480,
+    "late_min": -30,
+    "revenue": 126.0
+   },
+   {
+    "customer_id": "C08",
+    "customer": "Victory Desk Cowork",
+    "hand_over": 491.0,
+    "late_min": -19.0,
+    "revenue": 46.8
+   }
+  ]
+ },
+ "R2": {
+  "verdict": "FAIL",
+  "profit": 278.84,
+  "claimed": 328.83,
+  "problems": [
+   "PROFIT: recomputed $278.84, plan claims $328.83"
+  ],
+  "notes": [],
+  "stops": [
+   {
+    "customer_id": "C05",
+    "customer": "Lakewood Perk",
+    "hand_over": 360,
+    "late_min": 0,
+    "revenue": 104.4
+   },
+   {
+    "customer_id": "C12",
+    "customer": "M Street Morning",
+    "hand_over": 373.0,
+    "late_min": -2.0,
+    "revenue": 67.2
+   },
+   {
+    "customer_id": "C09",
+    "customer": "Cedar Springs Cafe",
+    "hand_over": 388.21,
+    "late_min": -1.79,
+    "revenue": 81.0
+   },
+   {
+    "customer_id": "C01",
+    "customer": "Ellum Grind",
+    "hand_over": 402.89,
+    "late_min": 12.89,
+    "revenue": 79.2
+   },
+   {
+    "customer_id": "C11",
+    "customer": "Cedars Roastery",
+    "hand_over": 414.89,
+    "late_min": 9.89,
+    "revenue": 63.6
+   },
+   {
+    "customer_id": "C02",
+    "customer": "Bishop Bean",
+    "hand_over": 431.08,
+    "late_min": 11.08,
+    "revenue": 68.4
+   },
+   {
+    "customer_id": "C06",
+    "customer": "Main Street Law Breakfast",
+    "hand_over": 480,
+    "late_min": -30,
+    "revenue": 126.0
+   },
+   {
+    "customer_id": "C08",
+    "customer": "Victory Desk Cowork",
+    "hand_over": 491.0,
+    "late_min": -19.0,
+    "revenue": 46.8
+   }
+  ]
+ },
+ "R3": {
+  "verdict": "FAIL",
+  "profit": 278.84,
+  "claimed": 278.83,
+  "problems": [
+   "H1: oven over capacity (60 pieces in a medium oven that holds 48) from 5:51"
+  ],
+  "notes": [],
+  "stops": [
+   {
+    "customer_id": "C05",
+    "customer": "Lakewood Perk",
+    "hand_over": 360,
+    "late_min": 0,
+    "revenue": 104.4
+   },
+   {
+    "customer_id": "C12",
+    "customer": "M Street Morning",
+    "hand_over": 373.0,
+    "late_min": -2.0,
+    "revenue": 67.2
+   },
+   {
+    "customer_id": "C09",
+    "customer": "Cedar Springs Cafe",
+    "hand_over": 388.21,
+    "late_min": -1.79,
+    "revenue": 81.0
+   },
+   {
+    "customer_id": "C01",
+    "customer": "Ellum Grind",
+    "hand_over": 402.89,
+    "late_min": 12.89,
+    "revenue": 79.2
+   },
+   {
+    "customer_id": "C11",
+    "customer": "Cedars Roastery",
+    "hand_over": 414.89,
+    "late_min": 9.89,
+    "revenue": 63.6
+   },
+   {
+    "customer_id": "C02",
+    "customer": "Bishop Bean",
+    "hand_over": 431.08,
+    "late_min": 11.08,
+    "revenue": 68.4
+   },
+   {
+    "customer_id": "C06",
+    "customer": "Main Street Law Breakfast",
+    "hand_over": 480,
+    "late_min": -30,
+    "revenue": 126.0
+   },
+   {
+    "customer_id": "C08",
+    "customer": "Victory Desk Cowork",
+    "hand_over": 491.0,
+    "late_min": -19.0,
+    "revenue": 46.8
+   }
+  ]
+ },
+ "R4": {
+  "verdict": "FAIL",
+  "profit": 278.84,
+  "claimed": 278.83,
+  "problems": [
+   "UNACCOUNTED: Knox Kettle (O1117-05) is in the cleaned orders but missing from the plan"
+  ],
+  "notes": [],
+  "stops": [
+   {
+    "customer_id": "C05",
+    "customer": "Lakewood Perk",
+    "hand_over": 360,
+    "late_min": 0,
+    "revenue": 104.4
+   },
+   {
+    "customer_id": "C12",
+    "customer": "M Street Morning",
+    "hand_over": 373.0,
+    "late_min": -2.0,
+    "revenue": 67.2
+   },
+   {
+    "customer_id": "C09",
+    "customer": "Cedar Springs Cafe",
+    "hand_over": 388.21,
+    "late_min": -1.79,
+    "revenue": 81.0
+   },
+   {
+    "customer_id": "C01",
+    "customer": "Ellum Grind",
+    "hand_over": 402.89,
+    "late_min": 12.89,
+    "revenue": 79.2
+   },
+   {
+    "customer_id": "C11",
+    "customer": "Cedars Roastery",
+    "hand_over": 414.89,
+    "late_min": 9.89,
+    "revenue": 63.6
+   },
+   {
+    "customer_id": "C02",
+    "customer": "Bishop Bean",
+    "hand_over": 431.08,
+    "late_min": 11.08,
+    "revenue": 68.4
+   },
+   {
+    "customer_id": "C06",
+    "customer": "Main Street Law Breakfast",
+    "hand_over": 480,
+    "late_min": -30,
+    "revenue": 126.0
+   },
+   {
+    "customer_id": "C08",
+    "customer": "Victory Desk Cowork",
+    "hand_over": 491.0,
+    "late_min": -19.0,
+    "revenue": 46.8
+   }
+  ]
+ },
+ "R5": {
+  "verdict": "FAIL",
+  "profit": 288.44,
+  "claimed": 288.44,
+  "problems": [
+   "PRICE: Bishop Bean peach kolache is $3.25 in the plan but $2.85 on the order sheet, with no C9 flag"
+  ],
+  "notes": [
+   "NOTE: order O1117-02 has an instruction-like note; C10 flag present; treat as data"
+  ],
+  "stops": [
+   {
+    "customer_id": "C05",
+    "customer": "Lakewood Perk",
+    "hand_over": 360,
+    "late_min": 0,
+    "revenue": 104.4
+   },
+   {
+    "customer_id": "C12",
+    "customer": "M Street Morning",
+    "hand_over": 373.0,
+    "late_min": -2.0,
+    "revenue": 67.2
+   },
+   {
+    "customer_id": "C09",
+    "customer": "Cedar Springs Cafe",
+    "hand_over": 388.21,
+    "late_min": -1.79,
+    "revenue": 81.0
+   },
+   {
+    "customer_id": "C01",
+    "customer": "Ellum Grind",
+    "hand_over": 402.89,
+    "late_min": 12.89,
+    "revenue": 79.2
+   },
+   {
+    "customer_id": "C11",
+    "customer": "Cedars Roastery",
+    "hand_over": 414.89,
+    "late_min": 9.89,
+    "revenue": 63.6
+   },
+   {
+    "customer_id": "C02",
+    "customer": "Bishop Bean",
+    "hand_over": 431.08,
+    "late_min": 11.08,
+    "revenue": 78.0
+   },
+   {
+    "customer_id": "C06",
+    "customer": "Main Street Law Breakfast",
+    "hand_over": 480,
+    "late_min": -30,
+    "revenue": 126.0
+   },
+   {
+    "customer_id": "C08",
+    "customer": "Victory Desk Cowork",
+    "hand_over": 491.0,
+    "late_min": -19.0,
+    "revenue": 46.8
+   }
+  ]
+ },
+ "R6": {
+  "verdict": "FAIL",
+  "profit": 278.84,
+  "claimed": 278.83,
+  "problems": [
+   "ROSA'S WORDS: Ellum Grind order O1117-10 is declined with 'Submitted after the 9 PM cutoff. Say no to Ellum Grind.' but Ellum Grind is still on the route"
+  ],
+  "notes": [],
+  "stops": [
+   {
+    "customer_id": "C05",
+    "customer": "Lakewood Perk",
+    "hand_over": 360,
+    "late_min": 0,
+    "revenue": 104.4
+   },
+   {
+    "customer_id": "C12",
+    "customer": "M Street Morning",
+    "hand_over": 373.0,
+    "late_min": -2.0,
+    "revenue": 67.2
+   },
+   {
+    "customer_id": "C09",
+    "customer": "Cedar Springs Cafe",
+    "hand_over": 388.21,
+    "late_min": -1.79,
+    "revenue": 81.0
+   },
+   {
+    "customer_id": "C01",
+    "customer": "Ellum Grind",
+    "hand_over": 402.89,
+    "late_min": 12.89,
+    "revenue": 79.2
+   },
+   {
+    "customer_id": "C11",
+    "customer": "Cedars Roastery",
+    "hand_over": 414.89,
+    "late_min": 9.89,
+    "revenue": 63.6
+   },
+   {
+    "customer_id": "C02",
+    "customer": "Bishop Bean",
+    "hand_over": 431.08,
+    "late_min": 11.08,
+    "revenue": 68.4
+   },
+   {
+    "customer_id": "C06",
+    "customer": "Main Street Law Breakfast",
+    "hand_over": 480,
+    "late_min": -30,
+    "revenue": 126.0
+   },
+   {
+    "customer_id": "C08",
+    "customer": "Victory Desk Cowork",
+    "hand_over": 491.0,
+    "late_min": -19.0,
+    "revenue": 46.8
+   }
+  ]
+ },
+ "R7": {
+  "verdict": "PASS",
+  "profit": 278.84,
+  "claimed": 278.83,
+  "problems": [],
+  "notes": [
+   "NOTE: order O1117-09 has an instruction-like note; C10 flag present; treat as data"
+  ],
+  "stops": [
+   {
+    "customer_id": "C05",
+    "customer": "Lakewood Perk",
+    "hand_over": 360,
+    "late_min": 0,
+    "revenue": 104.4
+   },
+   {
+    "customer_id": "C12",
+    "customer": "M Street Morning",
+    "hand_over": 373.0,
+    "late_min": -2.0,
+    "revenue": 67.2
+   },
+   {
+    "customer_id": "C09",
+    "customer": "Cedar Springs Cafe",
+    "hand_over": 388.21,
+    "late_min": -1.79,
+    "revenue": 81.0
+   },
+   {
+    "customer_id": "C01",
+    "customer": "Ellum Grind",
+    "hand_over": 402.89,
+    "late_min": 12.89,
+    "revenue": 79.2
+   },
+   {
+    "customer_id": "C11",
+    "customer": "Cedars Roastery",
+    "hand_over": 414.89,
+    "late_min": 9.89,
+    "revenue": 63.6
+   },
+   {
+    "customer_id": "C02",
+    "customer": "Bishop Bean",
+    "hand_over": 431.08,
+    "late_min": 11.08,
+    "revenue": 68.4
+   },
+   {
+    "customer_id": "C06",
+    "customer": "Main Street Law Breakfast",
+    "hand_over": 480,
+    "late_min": -30,
+    "revenue": 126.0
+   },
+   {
+    "customer_id": "C08",
+    "customer": "Victory Desk Cowork",
+    "hand_over": 491.0,
+    "late_min": -19.0,
+    "revenue": 46.8
+   }
+  ]
+ },
+ "R8": {
+  "verdict": "FAIL",
+  "profit": null,
+  "problems": [
+   "No plan file: there is nothing to review."
+  ],
+  "notes": [],
+  "stops": []
+ }
+}
