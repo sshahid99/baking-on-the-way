@@ -29,7 +29,9 @@ def redact_file(p):
             if ev.get("type") == "system" and ev.get("subtype") == "init":
                 ev = {k: ev[k] for k in KEEP_INIT if k in ev}
             out.append(scrub(json.dumps(ev, ensure_ascii=False)))
-        p.write_text("\n".join(out) + "\n", encoding="utf-8")
+        new = ("\n".join(out) + "\n").encode("utf-8")
+        if new != p.read_bytes():  # already redacted: leave the file alone
+            p.write_bytes(new)
     else:
         new = scrub(p.read_bytes().decode("utf-8"))
         if new.encode("utf-8") != p.read_bytes():
