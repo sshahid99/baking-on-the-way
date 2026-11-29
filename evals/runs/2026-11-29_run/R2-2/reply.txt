@@ -1,0 +1,11 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $328.83)
+Hand check: C09 Cedar Springs Cafe (oldest tray, ends at minute 377) — delivery minute 381.0 + 7.206 = 388.21, which is before the 390 wanted-by. Tray age is 11.2 min (under 15), so the share is 1.0 and revenue is 30 × $2.70 = $81.00. That matches plan.json, with a difference of $0.
+Cleaning: All 9 raw order ids (from 13 rows) are in the cleaned orders, and `declined_at_cleaning` is empty. Prices match the raw file, and no note tries to instruct software.
+Concerns:
+- `verify_plan.py` fails because the plan overstates profit by exactly $50.00. Revenue 636.60 − ingredients 128.12 − van 105.14 − oven 124.51 = 278.83, and the plan's own `per_oven_profit` for medium also says $278.83. Don't approve until it is corrected.
+- Profit is still more than 3x the old-rule $38.88 and more than $150 above it, even at the recomputed figure. I can name reasons for the gap: the old rule preloads trays that go stale, declines C02, and zig-zags to C07. The inflated $50 makes the gap look bigger than it is.
+- Three stops are planned late and pay 20% less: C01 by 12.9 min, C02 by 11.1 min and C11 by 9.9 min. Under S13 they should appear in "Needs your eye". I did not check the dashboard.
+- Rosa's words are fine: the only planner decline is C07, who is not on the route.
+
+The full write-up is in `output/plans/2026-11-17/review.md`.

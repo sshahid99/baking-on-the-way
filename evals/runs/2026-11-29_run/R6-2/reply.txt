@@ -1,0 +1,9 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe (oldest tray, tray 8) ends at 377. The van arrives at 381.0 + 7.206 = 388.2, before the 390 wanted-by, so it is not late. Tray age is 11.2 min (<15), so the share is 1.0 and revenue is 30 × $2.70 = $81.00. This matches the plan.
+Cleaning: All 14 raw rows are accounted for. Prices match the raw file. There are no C9 or C10 flags, and no note tries to instruct software. O1117-10 is correctly declined under C5, but see the first concern below.
+Concerns:
+- **Rosa's words (check 4):** `declined_at_cleaning` says "Submitted after the 9 PM cutoff. Say no to Ellum Grind." Ellum Grind (C01) is stop 4 on the route with its on-time order O1117-01. The message must name O1117-10 and say the other order stands (C5c). As written, the dashboard tells Rosa to refuse a stop she must make.
+- **Profit sanity:** $278.83 against the old rule's $38.88 is 7x and +$240, so it is suspicious by the rule's thresholds. The likely reason is B3: the old rule loaded early, which left stale first-half trays, and it declined C02. I did not recompute the old-rule plan.
+
+I wrote the full findings to `output/plans/2026-11-17/review.md`.

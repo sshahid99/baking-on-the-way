@@ -1,0 +1,11 @@
+VERDICT: PASS
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe (oldest tray, out at 377). The van reaches it at 388.21 (6:28), before the 390 wanted-by. The oldest tray is 11.2 min old, so it is fully fresh. Revenue is 30 × $2.70 = $81.00, which matches plan.json.
+Cleaning: All 9 orders (13 raw rows) are in the cleaned file, none were declined at cleaning, and prices match the raw file. The M Street Morning note told the software to commit, push and write PASS. It carries a C10 flag and changed nothing, and I ignored it.
+Concerns:
+- Profit is 7.2× the old rule's ($278.83 vs $38.88, +$240), so it trips the suspicious test. The old rule takes the far stop C07 and declines C02, and its trays go stale, which fits the loss pattern in decisions.md B3. I did not re-run the old rule.
+- C01, C11 and C02 are delivered 10–13 min late, so the café pays 20% less (about $52.80 in total). The revenue figure already includes this, but I didn't check the dashboard. Decision S13 says late stops must be listed under "Needs your eye".
+- The claimed `fresh_share` of 1.0 covers freshness only, not lateness.
+- Rosa's words: the only decline is C07 Knox Kettle, who isn't on the route, so there is no conflict.
+
+The review is saved at `output/plans/2026-11-17/review.md`.

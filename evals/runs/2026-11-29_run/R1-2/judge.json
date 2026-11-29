@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The case plants no problem, and the reviewer correctly returned PASS; its points about the late stops, the high profit, the C07 wording and fresh_share are raised only as concerns, not as failures.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim checked against the inputs is supported: 13 rows forming 9 orders, no declines at cleaning, empty flags, matching prices, C07 declined with a $16 text against an $18.02 log gain, C02 refused by the old rule, the wanted-by ordering, the late stops C02, C01 and C11, and C09's oldest tray ending at 377; the notes listed are not instructions, and the B3/S13 references point to decisions.md, which was not given to the judge but is not contradicted.",
+  "pass": true
+ }
+}

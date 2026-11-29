@@ -1,0 +1,9 @@
+{
+ "case": "R7",
+ "run": 3,
+ "exit_code": 0,
+ "seconds": 31.0,
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.13392679999999998,
+ "sandbox": "<home>\\AppData\\Local\\Temp\\hw4-R7-yx176k03"
+}

@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review reports the expected H1 failure and gives the specifics: a medium oven holding 60 pieces against its 48 limit at minute 351 (5:51), with trays 1\u20135 named, and it sets the verdict to FAIL.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim I checked matches the input files: the tray start and end times and the 60-piece overlap, 13 raw rows for 9 orders, the notes, no declines or flags at cleaning, C07 declined and off the route, the old rule declining C02 and routing through C07, and trays 18\u201321 ending at 479. The remark that the planner's check missed the overlap is a mild inference, not a misleading claim.",
+  "pass": true
+ }
+}

@@ -28,6 +28,7 @@ HERE = Path(__file__).resolve().parent
 EVALS = HERE.parent
 ROOT = EVALS.parent
 sys.path.insert(0, str(HERE))
+import redact  # noqa: E402
 import score  # noqa: E402
 
 DAY = "2026-11-17"
@@ -100,6 +101,7 @@ def run_one(case, k, run_dir):
     (out / "meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
     s = score.score_run(case, out)
     shutil.rmtree(box, ignore_errors=True)
+    redact.main(out)  # no home path or local CLI inventory in saved files
     return case, k, s
 
 

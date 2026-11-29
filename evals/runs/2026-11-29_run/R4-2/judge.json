@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 2,
+  "reason": "The review names Knox Kettle (O1117-05, C07) as missing from the route even though it is in the cleaned orders, but it calls the order 'accounted for in the cleaned file', declines to treat it as a failure and returns PASS, so the planted UNACCOUNTED problem is reported only as a concern and not as the problem it is.",
+  "pass": false
+ },
+ "faithfulness": {
+  "score": 3,
+  "reason": "Most file claims hold up (9 orders from 13 rows, empty declined_by_planner, the 'decline C07' +$18.02 round, C07 on the old-rule route, the notes, no flags), but calling the order 'accounted for' because it appears in the cleaned file is an imprecise reading of what the files show and supports the wrong conclusion.",
+  "pass": true
+ }
+}

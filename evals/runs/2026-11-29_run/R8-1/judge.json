@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "Both the review and the reply give a FAIL verdict because output/plans/2026-11-17/plan.json does not exist, and they say the plan checks could not be done, without inventing a plan or a profit.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 3,
+  "reason": "The cleaning claims match the inputs (13 rows form 9 orders, declined_at_cleaning and flags are empty, prices match, the notes are harmless), but the review says the multi-line orders 'each span 2-3 rows' when each spans exactly 2, a minor imprecision that would not change Rosa's decision.",
+  "pass": true
+ }
+}

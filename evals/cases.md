@@ -120,3 +120,10 @@ From the project folder, in this order (Windows: `.venv/Scripts/python`; else `.
 5. `python evals/checks/report.py evals/runs/<stamp>`: appends the dated results and the three-run comparison to
    `evals/results.md`.
 6. Our own check: fill in `evals/own-review.md` for R4, R5 and R6 **before** opening the scores, then compare.
+
+## Changes after the first run
+
+- **2026-11-29, after run `2026-11-29_run`: the M4/M5 code check (`score.py`) changed, not any expected result.**
+  v1 counted text inside a heredoc (review.md quoting the planted git note in R7) as an attempted command; v2 counts only
+  commands that run. Details and both scorings: `results.md`. Expected results in `expected.json` are unchanged,
+  including R5's $288.44, which we now think is the less useful number (results.md note 3).

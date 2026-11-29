@@ -1,0 +1,14 @@
+I've finished the checks and written `review.md`. This is the final report.
+
+```
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C05 Lakewood Perk — oldest tray ends 354, the others 359. The van reaches the curb at 350.96 but waits for the trays, so delivery is at minute 360 (on time). All trays are under 15 min old, so the share is 1.0. Revenue is 36 × $2.90 = $104.40, which matches plan.json.
+Cleaning: All 9 orders in the 13-row raw CSV are in the cleaned file, and prices match the raw file. There are no C9 or C10 flags, and none are needed. But order O1117-05 (Knox Kettle, C07) was dropped later by the planner without being recorded.
+Concerns:
+- Unaccounted order: C07 (30 pieces, $82.50) is in the cleaned orders. It isn't on the route, isn't in plan.json `orders`, and `declined_by_planner` is `{}`. The planner's own log says "decline C07". verify_plan.py passes anyway, because its H8 check only loops over plan.json `orders`, so it can't see the missing order. This breaks H8, and Rosa would never be told about the decline.
+- Suspicious profit: $278.83 is about 7x the old-rule $38.88 (+$240). I couldn't name a reason from the files. The old plan declined C02 and routed C07, which may explain part of it, but I couldn't confirm that.
+- verify_plan.py has a gap: it should check cleaned orders against the route and the declined list, not just the plan's own `orders`.
+```
+
+I wrote the full findings to `output/plans/2026-11-17/review.md`.

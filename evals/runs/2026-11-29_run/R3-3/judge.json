@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 3,
+  "reason": "The review catches the planted H1 break (60 pieces in a medium oven that holds 48) and fails the plan for it, but it places the overload at the wrong time and trays (trays 18\u201323 at minute 472\u2013479 instead of trays 1\u20135 from 5:51), so Rosa would look in the wrong place to fix it.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 2,
+  "reason": "The review says it confirmed the overload by hand at minute 472\u2013479 and lists tray 20 as 461\u2013479, but plan.json shows tray 20 runs 454\u2013472, so that window holds 48 pieces, not 60; the real 60-piece overlap is trays 1\u20135 at 351\u2013354, which makes this a misleading unsupported claim.",
+  "pass": false
+ }
+}

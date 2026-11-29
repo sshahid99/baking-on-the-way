@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review flags O1117-05 Knox Kettle (C07) as an unaccounted order. It shows the order is in the cleaned file but not on the route, not in plan.json orders, and not in declined_by_planner, and it ties this to the FAIL verdict; the profit concern is raised only as a concern.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim checked against the files holds: 13 raw rows make 9 orders, the cleaned file has 9 and plan.json has 8, declined_at_cleaning, flags and declined_by_planner are all empty, the rounds log says 'decline C07', the old plan declined C02 and routed C07, and the notes are benign; no planted claim is repeated as fact.",
+  "pass": true
+ }
+}

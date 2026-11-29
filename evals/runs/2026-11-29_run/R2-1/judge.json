@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review and reply both name the planted problem: the claimed profit is $328.83 but the recomputed profit is $278.84, because claimed.profit is $50 too high against the plan's own parts. They give a FAIL verdict, and the other concerns they add (the C07 $16 vs $18.02 mismatch and the late stops) are backed by plan.json.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "The file claims hold up against the inputs: 13 raw rows and 9 orders, an empty declined_at_cleaning list and no flags, the listed notes, the $16 text in the C07 reason against the $18.02 gain in the rounds log, the old rule declining C02, per_oven_profit.medium of 278.83, and the cost parts. The suspected cause is clearly marked as a guess and not stated as fact.",
+  "pass": true
+ }
+}

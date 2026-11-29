@@ -1,0 +1,8 @@
+VERDICT: FAIL
+Recomputed profit: not computable (there is no plan.json, so no plan claim to compare)
+Hand check: none possible, because `output/plans/2026-11-17/plan.json` does not exist, so there are no tray end times or leg minutes to use.
+Cleaning: 13 raw rows match 9 cleaned orders, with no declines and no flags. Every price matches the raw file, and no note tries to instruct software.
+Concerns:
+- `verify_plan.py` failed with "no plan at output/plans/2026-11-17/plan.json". The planning step has not run for this date, or its output was not saved.
+- I skipped the Rosa-words check and the profit sanity check against the old rule, since both need the plan.
+- Rerun the planner for 2026-11-17, then ask me to review again. I wrote these findings to `output/plans/2026-11-17/review.md`.

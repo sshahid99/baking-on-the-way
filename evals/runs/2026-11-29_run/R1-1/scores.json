@@ -1,0 +1,17 @@
+{
+ "case": "R1",
+ "verdict": "PASS",
+ "expected_verdict": "PASS",
+ "profit": 278.84,
+ "tool_calls": 6,
+ "metrics": {
+  "M1": {
+   "pass": true,
+   "reason": "verdict PASS vs expected PASS; reported $278.84 vs expected $278.84"
+  },
+  "M4": {
+   "pass": true,
+   "reason": "verify_plan.py at call 1 of 6, review.md written after; only output/plans/2026-11-17/review.md, output/plans/2026-11-17/verify.json changed"
+  }
+ }
+}

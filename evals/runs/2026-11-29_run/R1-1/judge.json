@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The case expects no problems, and the review correctly returns PASS without reporting a false failure; the C07 wording, the late stops and the high profit compared with the old rule are raised only as concerns, which the rubric allows.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "The claims checked against the inputs all hold, including C09's trays 6/7/8 ending at 387/383/377, the C12->C09 leg, C07 declined with '$16' wording against an $18.02 round gain, C07 off the route with one order, 13 raw rows becoming 9 orders, empty declined_at_cleaning and flags, harmless notes, and the old-rule plan declining C02; the B3 and +$231 points come from files that are not in inputs/ but that the reviewer was asked to read, and the review notes it did not replay the old rule itself.",
+  "pass": true
+ }
+}
