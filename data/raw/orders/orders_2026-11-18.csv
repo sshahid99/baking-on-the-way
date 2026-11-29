@@ -1,0 +1,17 @@
+order_id,customer,address,wanted_by,item,quantity,agreed_price,submitted_at,notes
+O1118-02,Bishop Bean,408 N Bishop Ave,7:30,cream cheese kolache,30,2.85,2026-11-17 14:57,
+O1118-03,Uptown Commons Cowork,2401 McKinney Ave,8:00,cream cheese kolache,24,2.60,2026-11-17 19:57,
+O1118-04,Greenville Grounds,1920 Greenville Ave,7:00,peach kolache,18,2.75,2026-11-17 17:38,
+O1118-10,White Rock Brew,7324 Gaston Ave,7:30,apricot kolache,24,2.75,2026-11-17 16:01,
+O1118-06,Knox Kettle,4514 Travis St,6:45,sausage-jalapeno klobasnek,18,2.75,2026-11-17 14:21,
+O1118-06,Knox Kettle,4514 Travis St,6:45,apricot kolache,12,2.75,2026-11-17 14:21,
+O1118-05,Lakewood Perk,6334 La Vista Dr,6:00,apricot kolache,12,2.90,2026-11-17 14:14,
+O1118-08,Cedars Roastery,1110 S Lamar St,7:00,peach kolache,12,2.65,2026-11-17 16:52,gate code 4411
+O1118-07,Cedar Springs Cafe,3902 Cedar Springs Rd,6:30,sausage-jalapeno klobasnek,12,2.70,2026-11-17 15:39,
+O1118-04,Greenville Grounds,1920 Greenville Ave,7:00,cream cheese kolache,12,2.75,2026-11-17 17:38,
+O1118-01,Ellum Grind,2715 Elm St,6:45,apricot kolache,30,2.75,2026-11-17 17:36,
+O1118-05,Lakewood Perk,6334 La Vista Dr,6:00,peach kolache,a dozen,0.00,2026-11-17 14:14,
+O1118-09,Harwood Clinic Staff Room,5323 Harry Hines Blvd,7:30,apricot kolache,18,3.10,2026-11-17 14:51,
+O1118-09,Harwood Clinic Staff Room,5323 Harry Hines Blvd,7:30,cream cheese kolache,24,3.10,2026-11-17 14:51,
+O1118-08,Cedars Roastery,1110 S Lamar St,7:00,cream cheese kolache,18,2.65,2026-11-17 16:52,gate code 4411
+O1118-07,Cedar Springs Cafe,3902 Cedar Springs Rd,6:30,cream cheese kolache,18,2.70,2026-11-17 15:39,

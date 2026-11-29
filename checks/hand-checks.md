@@ -12,7 +12,7 @@ From `output/plans/2026-11-09/plan.json`, pick one stop (for example the one in 
 
 | checked by | date | stop | my number | system's number | match? |
 |---|---|---|---|---|---|
-| | | | | | |
+| Faith | November 9 | Stop 1: Cedar Springs Cafe | $64.80 at 6:00 | $64.80 at 6:00 | Yes |
 
 ## H-2: one morning's costs (same plan)
 Hours = (`claimed.back_at` − `claimed.shift_start`) / 60. Van = hours × $38. Oven = hours × the rate
@@ -21,7 +21,7 @@ using `ingredient_prices`. Compare with `claimed.van_cost`, `oven_cost`, `ingred
 
 | checked by | date | my van / oven / ingredients | system's | match? |
 |---|---|---|---|---|
-| | | | | |
+| Faith | November 29th | van $105.09 / oven $82.96 / ingredients $84.31 | van $105.09 / oven $82.96 / ingredients $84.31 | yes |
 
 ## H-3 (optional): one BLS price
 Look up flour APU0000701111 for the month in `bls_months` on https://data.bls.gov/timeseries/APU0000701111

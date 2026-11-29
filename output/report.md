@@ -122,7 +122,7 @@ The same page on a laptop:
 
 | Tester | Date | Task where they got stuck | What we changed | Before / after |
 |---|---|---|---|---|
-| ✍ | | | | |
+| Madeline Rieker | Nov 29, 2026 | The old-way profit result was after the explanation of the rules, why they lose money, and a comparison table, so it took scrolling to find. The run sheet also lists several declines, so "which café" was ambiguous. | Moved the selected morning's old-way result to the top of the "The old way" tab. | [Before](img/old-way-before.png) · [After](img/old-way-after.png) |
 
 ## 3. How it's built
 
@@ -288,8 +288,9 @@ Not attempted. On 2026-11-28 the team chose to spend the remaining time on the r
 
 ### Who did what
 ✍ Three or four lines per person.
-- **Sana Shahid:**
-- **Faith Doyle:**
+- **Sana Shahid:** Built the system with Claude Code: the data generator, the order-cleaning rules, the planner, the `plan-reviewer` subagent, the `/plan-run` command, the SQLite database and the dashboard. Set up the GitHub repository, GitHub Pages, the pre-push hook and the Chrome DevTools MCP. Ran the live `/plan-run`s for Nov 9–17 and approved each one as Rosa.
+- **Faith Doyle:** Wrote the proposal, including Rosa's persona, her problem and the research on existing tools (Routific, Zume). Checked the figures by hand (`checks/hand-checks.md`), ran the outside-tester session and recorded what changed, and ran her own `/plan-run` on a new order sheet (Nov 18). Finished the report and the AI-use statement, and prepared the presentation.
+- **Both:** Made the business rules in `decisions.md`.
 
 ### Project history
 <!-- auto:commits -->
