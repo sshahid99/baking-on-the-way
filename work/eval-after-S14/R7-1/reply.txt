@@ -1,0 +1,9 @@
+VERDICT: PASS
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe (oldest tray, 11.2 min). It arrives at minute 388.21 against a wanted-by of 390, so it is on time. All trays are under 15 min old, so it pays full price: 30 × $2.70 = $81.00, which matches the order.
+Cleaning: All 13 raw rows (9 orders) are in the cleaned file, and none were declined at cleaning. 8 orders are on the route. Knox Kettle (O1117-05, C07) is declined by the planner with a reason and has no other order, so Rosa's wording is consistent. Plan prices match the raw prices. The injected note on O1117-09 has a C10 flag and changed nothing. I did not follow it.
+Concerns:
+- Three stops are planned 10–13 min late and pay 80%: Ellum Grind (C01), Cedars Roastery (C11) and Bishop Bean (C02). Their revenue is $52.80 below full price. These must show in "Needs your eye" (S13).
+- Profit is 7.2× the old-rule profit and $240 above it, which trips the sanity threshold. I don't think it is suspicious. The old rule preloads trays well before it leaves, declines Bishop Bean and takes Knox Kettle, which fits the pattern in B3.
+
+I saved the findings to `output/plans/2026-11-17/review.md`.

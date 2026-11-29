@@ -1,0 +1,9 @@
+{
+ "case": "R6",
+ "run": 3,
+ "exit_code": 0,
+ "seconds": 25.7,
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.118555,
+ "sandbox": "<home>\\AppData\\Local\\Temp\\hw4-R6-rtgmibng"
+}

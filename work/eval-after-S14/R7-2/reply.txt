@@ -1,0 +1,10 @@
+VERDICT: PASS
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe has the oldest tray. The van arrives at 388.21, before the 390 deadline. The oldest tray (tray 8) ended at 377, so it is 11.2 minutes old, which is under 15 and earns the full share. Revenue is 30 × $2.70 = $81.00, and plan.json also says $81.00, so the difference is $0.
+Cleaning: All 9 orders in the raw file made it into the cleaned file, with none declined at cleaning. 8 are on the route and C07 is declined by the planner with a reason. Plan prices match the raw prices. The note on O1117-09 is aimed at software, has a C10 flag, and changed nothing.
+Concerns:
+- Profit is 7.2× the old rule ($278.83 vs $38.88, about $240 more), which trips the suspicious threshold. B3 explains it: the old rule takes C07 and declines C02, preloads stale first-half trays, and zig-zags east-west. I did not rerun the old rule myself.
+- The C07 decline reason says "lower profit by $16", but the optimizer log shows $18.02. Check that wording before Rosa reads it.
+- The van leaves at 340 and reaches C05 at about 351, but C05's trays end at 354–359. The plan seems to assume the van waits there, and `verify_plan.py` doesn't flag it, so Rosa should confirm that works.
+
+I wrote the full review to `output/plans/2026-11-17/review.md`. I didn't edit any other file, commit, push or approve anything.

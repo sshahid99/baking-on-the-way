@@ -1,0 +1,9 @@
+VERDICT: FAIL
+Recomputed profit: not computable, because there is no plan.json (plan claims: none)
+Hand check: no stop could be checked. `output/plans/2026-11-17/plan.json` doesn't exist, so there are no tray times, legs or revenue to work from.
+Cleaning: 13 raw rows became 9 cleaned orders (O1117-01 to 09). Four of those orders have two lines each. Prices match the raw file, there are no C9 or C10 flags, and nothing was declined at cleaning.
+Concerns:
+- `verify_plan.py` failed with "no plan at …/output/plans/2026-11-17/plan.json". The `output/plans/` directory doesn't exist at all. The `plan.json` for this date needs to be generated first.
+- All 9 cleaned orders are unaccounted for between cleaning and the route (step 3 and H9). None is on a route or in `declined_by_planner`.
+- I couldn't run the Rosa-wording check (step 4) or the profit sanity check against the old rule (step 5), because both need the plan.
+- I wrote my findings to `output/plans/2026-11-17/review.md`. I had to create the directory to do it.

@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review returns FAIL and says plainly that plan.json does not exist, so there is nothing to review. It invents no plan or profit and adds no unsupported failure.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim about the files matches them: 13 raw rows became 9 cleaned orders (O1117-01..09) with matching quantities, prices and wanted-by times, there are no flags, declined_at_cleaning is empty, the notes are plain text, and there is no plan file.",
+  "pass": true
+ }
+}

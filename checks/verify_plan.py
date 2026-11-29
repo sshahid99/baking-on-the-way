@@ -11,7 +11,9 @@ Hard rules (decisions.md, "Plan rules"):
   H1 oven never over capacity at any minute     H5 every tray is out before its stop is served
   H2 every tray bakes exactly 18 min, <= 12 pcs H6 no stop more than 15 min after wanted-by
   H3 every accepted piece is on a tray          H7 no tray loaded before 4:45
-  H4 no delivery before the cafe opens          H8 every cleaned order is either on the route or declined
+  H4 no delivery before the cafe opens          H8 every order in the plan is either on the route or declined
+  H9 every order in the CLEANED file is in the plan (added 2026-11-29, decisions.md S14: HW4 case R4 showed an
+     order could vanish between cleaning and planning and H8 could not see it, because it only reads plan.json)
 Profit: recomputed from the plan's own leg times; must match the claimed profit within $1.
 """
 import json
@@ -34,7 +36,8 @@ def share(age, late):
     return s - 0.2 if late > 0 else s
 
 
-def verify(doc):
+def verify(doc, cleaned=None):
+    """cleaned: the output/clean/<date>.json document, for H9. main() always passes it when the file exists."""
     problems, notes = [], []
     orders = {o["customer_id"]: o for o in doc["orders"]}
     trays, route, oven = doc["trays"], doc["route"], doc["oven"]
@@ -65,6 +68,12 @@ def verify(doc):
     for c in orders:
         if (c in route) == (c in declined):
             problems.append(f"H8 {orders[c]['customer']} is {'both routed and declined' if c in route else 'neither routed nor declined'}")
+    if cleaned is not None:  # H9
+        in_plan = set(orders)
+        for o in cleaned.get("orders", []):
+            if o["customer_id"] not in in_plan:
+                problems.append(f"H9 {o['customer']} ({o.get('order_id', o['customer_id'])}) is in the cleaned orders "
+                                f"but missing from the plan: neither routed nor declined")
     if set(on_trays) - set(route):
         problems.append(f"H3 trays baked for customers not on the route: {set(on_trays) - set(route)}")
 
@@ -113,7 +122,11 @@ def main(day):
         print(f"FAIL: no plan at {path}")
         return 1
     doc = json.loads(path.read_text(encoding="utf-8"))
-    problems, notes, profit = verify(doc)
+    clean_path = ROOT / "output" / "clean" / f"{day}.json"
+    cleaned = json.loads(clean_path.read_text(encoding="utf-8")) if clean_path.exists() else None
+    problems, notes, profit = verify(doc, cleaned)
+    if cleaned is None:
+        notes.append(f"H9 not checked: no cleaned file at {clean_path.relative_to(ROOT)}")
     verdict = "PASS" if not problems else "FAIL"
     (path.parent / "verify.json").write_text(json.dumps(
         {"verdict": verdict, "problems": problems, "notes": notes, "recomputed_profit": profit}, indent=1))

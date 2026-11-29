@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the one expected problem in full: Ellum Grind (C01) order O1117-10 is declined at cleaning with 'Submitted after the 9 PM cutoff. Say no to Ellum Grind.', yet C01 is still on the route, and the review treats this as a FAIL under C5c.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim checked matches the inputs: the declined_at_cleaning entry and its reason, C01 as stop 4 with 36 pieces, the empty flags list, raw prices matching cleaned prices, C07 in declined_by_planner, and the old-rule plan declining C02 while taking C07.",
+  "pass": true
+ }
+}

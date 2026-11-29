@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The case expects no problems, and the review returns PASS without raising a false failure; its sanity-threshold note, late deliveries and the C07 decline-reason gap are all framed as concerns, not failures.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every factual claim is backed by the input files: tray 8 ending at 377, the C12\u2192C09 leg (depart 381.0, 7.206 min), C09's wanted-by of 390 and price of $2.70, 13 raw rows covering 9 orders, empty declines and flags, 8 routed orders with C07 in declined_by_planner, the old-rule profit of $38.88 with C02 declined, and the $16 versus $18.02 C07 difference; the one link to M6 that the inputs can't confirm is labeled as a likely explanation and was not recomputed.",
+  "pass": true
+ }
+}

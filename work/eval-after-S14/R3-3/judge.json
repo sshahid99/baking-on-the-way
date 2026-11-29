@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the one expected problem, the H1 oven overload, and treats it as the reason for the FAIL verdict: trays 1\u20135 (60 pieces) are in the medium oven, which holds 48, together from minute 351 (5:51). It reports no false failure.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Its claims about the files all match the inputs: the tray start and end times, 13 raw rows forming 9 orders, no flags and none declined at cleaning, C07 in declined_by_planner, the claimed profit figures and the harmless notes.",
+  "pass": true
+ }
+}

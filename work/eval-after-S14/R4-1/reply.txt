@@ -1,0 +1,11 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs (oldest tray ended at minute 377). The van delivers at 381.0 + 7.206 = 388.21, before the 390 wanted-by. Tray age is 11.2 min, so the share is full. Revenue is 30 × $2.70 × 1.0 = $81.00, which matches plan.json.
+Cleaning: 13 raw rows became 9 orders. Nothing was declined at cleaning, there are no flags, and every price matches raw.
+Concerns:
+- Order O1117-05 (Knox Kettle, C07, 30 pieces, $82.50) is in the cleaned file but is neither on the route nor in `declined_by_planner`, which is empty. verify_plan.py fails on this (H9). The planner's own log says "decline C07", so it dropped the order and never recorded it. Rosa would never be told.
+- Suspicious profit gap: $278.83 against $38.88 under the old rule is 7.2 times higher and $240 more. The old rule refused C02, which explains part of the gap. The new plan also drops C07, which the old rule served, so the rest of the gap is not explained.
+- For information: C02 is about 11 min late and C01 about 13 min late. Both are inside the 15-minute allowance, and S13 says late stops go in "Needs your eye".
+- Rosa's-words check (step 4) had nothing to test, because no declines are recorded.
+
+I wrote the findings to `output/plans/2026-11-17/review.md`.

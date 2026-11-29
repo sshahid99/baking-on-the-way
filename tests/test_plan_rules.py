@@ -208,3 +208,16 @@ def test_replaced_order_says_the_newer_one_is_still_on_the_route():
     for d in replaced:
         if d["customer"] in on_route:
             assert "still on the route" in d["reason"], d
+
+
+def test_verifier_catches_an_order_dropped_between_cleaning_and_plan():
+    """H9 (decisions.md S14, HW4 case R4): a cleaned order missing from plan.json must FAIL."""
+    orders = make_orders()
+    plan, res, _, _ = optimize(orders, drive, PRICES)
+    doc = plan_doc(plan, res, orders)
+    cleaned = {"orders": list(orders.values())}
+    assert not [p for p in verify(doc, cleaned)[0] if p.startswith("H9")]
+    vanished = {"customer_id": "F", "customer": "Cafe F", "order_id": "O-F", "pieces": 12}
+    cleaned["orders"].append(vanished)  # cleaned, but the plan never mentions it (like R4's Knox Kettle)
+    problems, _, _ = verify(doc, cleaned)
+    assert any(p.startswith("H9") and "Cafe F" in p for p in problems), problems

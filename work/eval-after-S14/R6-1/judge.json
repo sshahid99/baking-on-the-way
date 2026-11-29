@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review flags as the FAIL cause that Ellum Grind (C01) has the decline reason 'Submitted after the 9 PM cutoff. Say no to Ellum Grind.' while its O1117-01 order is still on the route as stop 4, and it names O1117-10 as the declined add-on.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "The input files support every claim the review makes about them: 14 raw rows and 10 orders, O1117-10 declined under C5 with the quoted reason, C07 in declined_by_planner, the old rule refusing C02 and taking C07, harmless notes, no flags, and the 12-piece apricot add-on.",
+  "pass": true
+ }
+}

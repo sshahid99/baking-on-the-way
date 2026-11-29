@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review flags the planted PROFIT problem with both figures, recomputed $278.84 against the plan's claimed $328.83, and gives FAIL as the verdict.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim about the files matches them: the 13 raw rows that make 9 orders, the empty flags, C07 in declined_by_planner with the '$16' reason against the $18.02 round-log gain, per_oven_profit medium of $278.83, the old rule declining C02, and the C09 tray and leg times; the stale-tray explanation is clearly marked as not verified.",
+  "pass": true
+ }
+}

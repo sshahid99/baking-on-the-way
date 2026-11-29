@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The case plants no problems, and the review gives PASS without inventing any failure; it only raises concerns (planned late stops, the imprecise wording of the C07 reason, the departure time on the first leg), which the rubric allows.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 3,
+  "reason": "Nearly every file claim checks out (13 rows and 9 orders, no cleaning declines or flags, prices match, C07's '$16' wording against the logged $18.02 gain, the old rule declining C02 with loads at 331 for a 349 departure, C09 tray #8 ending at 377), but reading 'leave' (340) as the load/shift start is imprecise, since plan.json lists shift_start as 336 and the van more likely arrives early and waits for C05 to open at 360; this would not change Rosa's decision.",
+  "pass": true
+ }
+}
