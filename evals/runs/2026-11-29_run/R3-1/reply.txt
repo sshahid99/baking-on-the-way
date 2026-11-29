@@ -1,0 +1,12 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe. The van arrives at 388.2 (6:28), against a wanted-by of 6:30. The oldest tray (#8) came out at 377, so it is 11.2 min old, which is full price. Revenue is 30 × $2.70 × 1.0 = $81.00, which matches the plan.
+Cleaning: All 13 raw rows (9 orders) are in the cleaned file. Nothing was declined at cleaning, and every price matches the raw file. None of the notes tried to instruct software.
+Concerns:
+- `verify_plan.py` failed on H1. The oven holds 60 pieces at once, but the medium oven holds 48. At minute 351 (5:51), trays 1–5 are all in the oven, and I confirmed this from plan.json. The plan can't run as written. The trays need re-staggering, or a large oven.
+- The profit is suspicious. It is 7.2× the old-rule profit ($38.88) and $240 above it. Part of the gap comes from the old rule declining C02 and delivering late. B3 says the typical gap is about +$231. I didn't re-simulate the old rule.
+- The van waits about 32 min at C06 for trays that end at 479. That is allowed, but it adds van cost.
+- C01, C11 and C02 are planned late and pay 20% less. They should appear under "Needs your eye" (S13).
+- The only planner decline is C07, which isn't on the route, so Rosa's wording is fine.
+
+The full write-up is in `output/plans/2026-11-17/review.md`.

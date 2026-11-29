@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review returns FAIL because plan.json is missing, so there is nothing to review; it lists the checks it could not run and does not invent a plan or a profit.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Its claims about the files are backed by the inputs: 13 raw rows across 9 order IDs, 9 cleaned orders with matching lines, an empty declined_at_cleaning, no flags and the 2026-11-28 22:09 cleaned_at stamp; the guess that planning never ran is clearly hedged.",
+  "pass": true
+ }
+}

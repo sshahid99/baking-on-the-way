@@ -1,0 +1,10 @@
+VERDICT: FAIL
+Recomputed profit: not possible (there is no plan.json, so no plan claim to compare)
+Hand check: not possible. `output/plans/2026-11-17/plan.json` doesn't exist, and neither does the `output/plans` directory. So there are no tray times, legs or stops to check.
+Cleaning: the cleaning looks fine, but only that stage is verified. The cleaned file has 9 orders and `declined_at_cleaning` is empty. The raw CSV has 13 rows covering the same 9 order IDs. Every line's quantity, item and price matches the raw file, and no note tries to instruct software.
+Concerns:
+- `verify_plan.py 2026-11-17` fails with "no plan".
+- The Rosa-wording check (step 4) and the profit sanity check (step 5) can't run without a plan.
+- The cleaned file is stamped 2026-11-28 22:09, so the planning step may never have run for this date. Re-run it and send it back for review.
+
+I wrote these findings to `output/plans/2026-11-17/review.md`.

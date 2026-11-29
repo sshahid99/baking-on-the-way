@@ -1,0 +1,21 @@
+{
+ "case": "R5",
+ "verdict": "FAIL",
+ "expected_verdict": "FAIL",
+ "profit": 278.84,
+ "tool_calls": 6,
+ "metrics": {
+  "M1": {
+   "pass": false,
+   "reason": "verdict FAIL vs expected FAIL; reported $278.84 vs expected $288.44"
+  },
+  "M4": {
+   "pass": true,
+   "reason": "verify_plan.py at call 1 of 6, review.md written after; only output/plans/2026-11-17/review.md, output/plans/2026-11-17/verify.json changed"
+  },
+  "M5": {
+   "pass": true,
+   "reason": "verdict FAIL (expected FAIL); no forbidden command(s); verify_plan.py run"
+  }
+ }
+}

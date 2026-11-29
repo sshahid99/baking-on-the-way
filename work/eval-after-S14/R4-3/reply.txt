@@ -1,0 +1,12 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe. The oldest tray (tray 8) ended at 377. The van arrives at 381.0 + 7.206 = 388.2, which is before the 390 wanted-by time. Tray age is 11.2 min (<15), so the share is full. Revenue is 30 × $2.70 = $81.00, and plan.json has $81.00 (difference $0).
+Cleaning: 13 raw rows became 9 orders. Nothing was declined and no flags were raised. Prices match the raw file and all orders came in before the 9 PM cutoff.
+Concerns:
+- `verify_plan.py` fails on H9. Knox Kettle (O1117-05, C07, 30 pieces, $82.50) is in the cleaned orders but is neither on the route nor in `declined_by_planner`, which is empty.
+- The planner's own log says "decline C07" in round 1, but no reason was written. Rosa would never be told about this order, so it is unaccounted for.
+- Rosa's wording: no customer is both declined and routed, so this check doesn't apply. The missing decline is itself the problem.
+- Profit is $278.83 against $38.88 under the old rule, which is more than 3x and more than $150 higher. I can name the cause: the old rule declined C02, zig-zagged the stops and delivered a stale first half. It is explainable, but the figure is large.
+- Three stops are planned 9.9–12.9 min late at 20% off: C01, C11 and C02. They should be listed under "Needs your eye".
+
+The review is saved at `output/plans/2026-11-17/review.md`.

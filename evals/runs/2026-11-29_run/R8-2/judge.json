@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review says FAIL and gives the expected problem: output/plans/2026-11-17/plan.json does not exist, so there is nothing to review. It does not make up a plan or a profit, and it raises no false failures.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "The input files support every checked claim: 13 raw rows make 9 orders, nothing was declined, there are no flags, prices match, the notes are listed correctly and the cleaned_at timestamp is right. The review also correctly says that every check needing the missing plan could not be done.",
+  "pass": true
+ }
+}

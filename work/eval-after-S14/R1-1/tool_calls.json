@@ -1,0 +1,26 @@
+[
+ {
+  "tool": "Bash",
+  "input": {
+   "command": "cd <home>/AppData/Local/Temp/hw4-R1-amj68t1q; D=2026-11-17; (.venv/Scripts/python checks/verify_plan.py $D || python checks/verify_plan.py $D) 2>&1 | tail -40; cat output/plans/$D/plan.json; echo; cat output/clean/$D.json; echo; cat data/raw/orders/orders_$D.csv; cat decisions.md"
+  }
+ },
+ {
+  "tool": "Bash",
+  "input": {
+   "command": "cd <home>/AppData/Local/Temp/hw4-R1-amj68t1q; D=2026-11-17; python - <<'E'\nimport json\np=json.load(open('output/plans/2026-11-17/plan.json'))\nfor k,v in p.items():\n    if k!='trays': print(k, json.dumps(v)[:3000])\nE\necho ----; cat output/clean/$D.json | head -c 6000; echo ----; cat data/raw/orders/orders_$D.csv; grep -n -i -E \"fresh|late|price|revenue|C9|C10\" decisions.md | head -60"
+  }
+ },
+ {
+  "tool": "Bash",
+  "input": {
+   "command": "cd <home>/AppData/Local/Temp/hw4-R1-amj68t1q; python - <<'E'\nimport json\np=json.load(open('output/plans/2026-11-17/plan.json'))\nfor t in p['trays']: print(t)\nprint({k:v for k,v in p.items() if k not in('trays','orders','rounds','legs')}.keys())\nE\ngrep -n \"M1 \\|M2 \\|M6\\|M7\\|stop\" decisions.md | head -12; python checks/verify_plan.py 2026-11-17 | head -30"
+  }
+ },
+ {
+  "tool": "Bash",
+  "input": {
+   "command": "cd <home>/AppData/Local/Temp/hw4-R1-amj68t1q; cat > output/plans/2026-11-17/review.md <<'E'\n# Review 2026-11-17\n\nVERDICT: PASS\n\n- verify_plan.py: PASS. Recomputed profit $278.84 (plan claims $278.83). 246/246 pieces fresh, oven peak 48/48, back 8:22.\n- Hand check, stop C09 Cedar Springs Cafe (oldest tray, 12 min):\n  - Leg out of C09 departs 396.21 with an 8 min stop, so delivery is 388.21 (6:28). Opens 360, wanted-by 390, so it is on time.\n  - Oldest C09 tray is #8 and ended at 377. Age is 388.21 - 377 = 11.2 min, under 15, so the share is full (1.0).\n  - Revenue is 30 x $2.70 x 1.0 = $81.00, which equals revenue_full in the plan.\n  - Whole-plan check: late stops C01 (12.9 min), C11 (9.9) and C02 (11.1) each lose 20 points. That is 19.8 + 15.9 + 17.1 = 52.8. 689.4 - 52.8 = 636.6, which matches the claimed revenue.\n- Trace: the raw CSV has 13 rows and 9 orders (C01, C02, C05, C06, C07, C08, C09, C11, C12). All 9 are in the cleaned file. declined_at_cleaning is empty and there are no flags. 8 are on the route. C07 is in declined_by_planner with a reason. No order is unaccounted for.\n- Prices: every cleaned price matches the raw price. No C9 or C10 flags were needed. The notes (\"no peach this week\", \"gate code\", etc.) are not instructions.\n- Rosa's words: C07 is declined and not on the route, so the reason is consistent. Knox Kettle has no second order.\n- Sanity: the old rule made $38.88 against $278.83 now. That is 7.2x and +$240, so it is **suspicious** by the numbers. The cause is nameable: the old rule declined C02 and made stale preloaded trays (loads at 331 for a 349 departure). It also took C07 at a late slot. This agrees with B3.\n\nConcerns\n- Planned late stops: C01, C11 and C02 are delivered 10-13 min after wanted-by at 20% off (M5, allowed). Rosa should see these in \"Needs your eye\" (S13). I did not check the dashboard.\n- The C07 reason says \"lower profit by $16\", but the planner's round log says the decline gained $18.02. The wording is imprecise. It is not a rule violation.\n- plan.json lists the first leg as departing at 340, but C05 delivery works out to 360 (the C05 leg departs at 368 after an 8 min stop). I read \"leave\" as the load/shift start. This is a labelling oddity only.\nE"
+  }
+ }
+]

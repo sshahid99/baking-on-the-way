@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The case expects no problems and the reviewer returned PASS; the three late stops, the old-rule gap and the C06 wait are raised only as concerns, not as failures.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim checked against the files holds up: 9 orders in 13 raw rows, empty declined_at_cleaning and flags, the 8 routed customers, C07 Knox Kettle (O1117-05) declined by the planner with a reason, tray 8 ending at 377 for C09, the old rule declining C02, and the notes as quoted; the reviewer also says plainly that it could not check the dashboard or re-simulate the old rule.",
+  "pass": true
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "case": "R8",
+ "run": 1,
+ "exit_code": 0,
+ "seconds": 13.1,
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.07494719999999999,
+ "sandbox": "<home>\\AppData\\Local\\Temp\\hw4-R8-h4labzcu"
+}

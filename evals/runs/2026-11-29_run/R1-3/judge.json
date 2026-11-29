@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The case expects no problems, and the review correctly gives a PASS without raising any false failure; the old-rule profit gap is noted only as a concern with an explanation.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "The review's claims about the files all match the inputs: the 13 raw rows and 9 orders, the empty declined_at_cleaning and flags fields, the quoted notes, C07's planner reason and its 7:00 wanted-by time, C09's tray and leg times, and the old_rule_plan route, loads and declined C02; the decisions.md B3 reference comes from a file the reviewer was asked to read.",
+  "pass": true
+ }
+}

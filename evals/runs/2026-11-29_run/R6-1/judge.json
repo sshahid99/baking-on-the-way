@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the planted problem exactly: the O1117-10 decline reason says 'Say no to Ellum Grind' while Ellum Grind (C01) is still on the route with O1117-01 standing, it ties this to C5c and makes it the main FAIL reason; the profit-sanity item is raised only as a concern.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 3,
+  "reason": "Nearly every file claim is supported (route position, trays 9-11 for C01, the decline text, no C9 flags, C07 declined by the planner, the old-rule loads and the C02 decline), but 'the first trays finish at 359' is imprecise because tray 3 ends at 354, a minor slip that would not change Rosa's decision.",
+  "pass": true
+ }
+}

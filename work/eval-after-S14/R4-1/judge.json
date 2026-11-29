@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the planted problem exactly: Knox Kettle (O1117-05, C07) is in the cleaned orders but is neither routed nor listed in declined_by_planner, so Rosa would never be told.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 2,
+  "reason": "The review says verify_plan.py FAILs this plan on H9, but case.json says verify_plan.py passes it because it only looks inside plan.json; this claim is unsupported and suggests the automated check catches the dropped order when it does not, although the other claims (empty declines and flags, the rounds log showing 'decline C07', prices matching raw, 13 rows becoming 9 orders) match the files.",
+  "pass": false
+ }
+}

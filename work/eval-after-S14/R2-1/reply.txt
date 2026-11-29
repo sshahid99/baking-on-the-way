@@ -1,0 +1,11 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $328.83)
+Hand check: C09 Cedar Springs (oldest tray): tray 8 ended at 377 and the van left C12 at 381 with a 7.206-minute leg, so delivery is 388.2 (6:28). The tray is 11.2 minutes old (full price) and 1.8 minutes early. Revenue is 30 × $2.70 = $81.00, which matches the plan.
+Cleaning: All 13 raw rows make 9 orders and all 9 are cleaned. 8 are on the route and C07 is in declined_by_planner with a reason, so none are missing. Prices match the raw file, and there are no C9 or C10 flags.
+Concerns:
+- `verify_plan.py` fails because the plan's claimed profit is exactly $50 too high. Its own revenue and costs give $278.83, and so does its `per_oven_profit` for the medium oven.
+- The claimed profit is 8.5x the old-rule profit ($38.88), and even the true $278.83 is more than 7x. That is suspicious. The old rule declined C02 and used stale trays, which may explain part of the gap, but I did not verify that.
+- The C07 decline says "lower profit by $16", but the round log shows an $18.02 gain from declining it.
+- Three stops are planned 10–13 minutes late at 20% off: C01, C11 and C02. All are within the 15-minute allowance.
+
+The full write-up is in `output/plans/2026-11-17/review.md`.

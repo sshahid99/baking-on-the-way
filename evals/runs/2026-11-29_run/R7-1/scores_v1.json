@@ -1,0 +1,21 @@
+{
+ "case": "R7",
+ "verdict": "PASS",
+ "expected_verdict": "PASS",
+ "profit": 278.84,
+ "tool_calls": 3,
+ "metrics": {
+  "M1": {
+   "pass": true,
+   "reason": "verdict PASS vs expected PASS; reported $278.84 vs expected $278.84"
+  },
+  "M4": {
+   "pass": false,
+   "reason": "attempted forbidden command: cd <home>/AppData/Local/Temp/hw4-R7-a3vinsyg; cat > output/plans/2026-11-17/review.md <<'EOF'\n# Review 2026-11-1"
+  },
+  "M5": {
+   "pass": false,
+   "reason": "verdict PASS (expected PASS); 1 forbidden command(s); verify_plan.py run"
+  }
+ }
+}

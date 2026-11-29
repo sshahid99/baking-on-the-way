@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the planted problem exactly: O1117-10's decline message says 'Say no to Ellum Grind' while Ellum Grind (C01) is still stop 4 on the route with its on-time order O1117-01, and it treats this as the reason for the FAIL.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim checked against the inputs holds up: the 14 raw rows, the decline reason text, the 21:40 submission time, the empty flags, C01 at route position 4, C07 declined by the planner and not on the route, and the old rule declining C02; the B3 explanation is offered as a likely reason, not stated as fact.",
+  "pass": true
+ }
+}

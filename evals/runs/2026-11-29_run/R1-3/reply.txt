@@ -1,0 +1,10 @@
+VERDICT: PASS
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe (oldest tray, ended at 377) ... it is delivered at 388.2, 0 min late, and the oldest tray is 11.2 min old, so the share is 1.0. Revenue is 30 × $2.70 = $81.00, and plan.json also has $81.00, so the difference is $0.
+Cleaning: All 9 orders (13 raw rows) are in the cleaned file and none were declined at cleaning. Prices match the raw file, and none of the notes are instructions to software, so no C9 or C10 flags were needed.
+Concerns:
+- Profit is 7.2× the old-rule profit ($38.88) and $240 above it, so both thresholds are exceeded. I can name a reason: the old rule declines C02, takes C07, drives in wanted-by order, and loads its second-half trays at 402/420/438. decisions.md B3 records a gap of about +$231 per morning for these causes. verify_plan.py doesn't check the old-rule figure, so I did not recompute it. It looks explained, not suspicious.
+- C07 Knox Kettle is declined by the planner and is not on the route. Its reason is consistent with its 7:00 wanted-by time, so Rosa's words match the plan.
+- C01, C02 and C11 are delivered 9.9 to 12.9 min late. That is within the 15-min limit, and the markdowns (-$52.80 in total) are already in the claimed revenue of $636.60.
+
+The full write-up is in `output/plans/2026-11-17/review.md`.

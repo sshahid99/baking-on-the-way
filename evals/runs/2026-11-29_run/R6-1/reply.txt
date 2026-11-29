@@ -1,0 +1,9 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe (oldest tray, out of the oven at 377). The van arrives at 388.21, so the tray is 11.2 min old, which is full freshness, and it is on time against the 390 wanted-by. Revenue is 30 × $2.70 = $81.00, which matches the plan with a $0 difference.
+Cleaning: All 10 order ids in the raw file are accounted for. O1117-01 to -09 are cleaned and O1117-10 is declined under C5 (submitted 21:40). Prices match the raw file, and none of the notes are instructions, so no C10 flags are needed.
+Concerns:
+- **Rosa's wording fails.** The reason for O1117-10 reads "Submitted after the 9 PM cutoff. Say no to Ellum Grind." But Ellum Grind (C01) is on the route and its order O1117-01 stands. The reason should name the declined add-on (12 apricot kolache) and say the other order still stands (C5c).
+- **Profit looks suspicious.** The plan's $278.83 is 7.2× the old-rule $38.88, and the gap is $240. A likely cause is that the old plan loaded trays early and they went stale, and it declined C02 (B3). I did not re-run the old rule myself, so I can't confirm that.
+
+I wrote the full review to `output/plans/2026-11-17/review.md`.

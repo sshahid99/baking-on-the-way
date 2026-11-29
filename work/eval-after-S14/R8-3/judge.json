@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review gives a FAIL verdict because plan.json is missing and there is nothing to review, and it does not make up a plan or a profit.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim about the input files is supported: 13 raw rows, 9 orders, four orders with two lines each (04, 05, 08, 09), prices matching the raw file, no flags and an empty declined_at_cleaning; the review also says plainly which checks it could not run without the plan.",
+  "pass": true
+ }
+}

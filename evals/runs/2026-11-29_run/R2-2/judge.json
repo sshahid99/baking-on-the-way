@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review returns a FAIL verdict and names the one expected problem precisely: recomputed profit is $278.84 but the plan claims $328.83, an overstatement of $50, with the medium per_oven_profit of $278.83 as supporting evidence.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every checkable claim matches the input files: the plan's route, trays and legs, the claimed and per-oven profit figures, the C07 decline, 13 raw rows covering 9 order ids, an empty declined_at_cleaning and flags list, matching prices, harmless notes and the old-rule plan that declines C02 and visits C07; the review also says plainly that it did not check the dashboard.",
+  "pass": true
+ }
+}

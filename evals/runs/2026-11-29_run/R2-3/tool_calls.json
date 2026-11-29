@@ -1,0 +1,38 @@
+[
+ {
+  "tool": "Bash",
+  "input": {
+   "command": "cd <home>/AppData/Local/Temp/hw4-R2-qewuxads; ls; (.venv/Scripts/python checks/verify_plan.py 2026-11-17 || python checks/verify_plan.py 2026-11-17) 2>&1 | tail -40"
+  }
+ },
+ {
+  "tool": "Read",
+  "input": {
+   "file_path": "<home>\\AppData\\Local\\Temp\\hw4-R2-qewuxads\\output\\plans\\2026-11-17\\plan.json"
+  }
+ },
+ {
+  "tool": "Read",
+  "input": {
+   "file_path": "<home>\\AppData\\Local\\Temp\\hw4-R2-qewuxads\\output\\clean\\2026-11-17.json"
+  }
+ },
+ {
+  "tool": "Read",
+  "input": {
+   "file_path": "<home>\\AppData\\Local\\Temp\\hw4-R2-qewuxads\\data\\raw\\orders\\orders_2026-11-17.csv"
+  }
+ },
+ {
+  "tool": "Read",
+  "input": {
+   "file_path": "<home>\\AppData\\Local\\Temp\\hw4-R2-qewuxads\\decisions.md"
+  }
+ },
+ {
+  "tool": "Bash",
+  "input": {
+   "command": "cd <home>/AppData/Local/Temp/hw4-R2-qewuxads; cat > output/plans/2026-11-17/review.md <<'EOF'\n# Review 2026-11-17\n\nVERDICT: FAIL\n\n## verify_plan.py\nFAIL. Recomputed profit $278.84, plan claims $328.83. Pieces fresh 246/246, oven peak 48/48, back 8:22.\nThe plan's own numbers show the error: claimed revenue 636.60 - van 105.14 - oven 124.51 - ingredients 128.12 = 278.83.\nThat also equals per_oven_profit.medium (278.83). So `claimed.profit` is overstated by $50.00.\nThe dashboard would tell Rosa the wrong profit.\n\n## Hand check: C09 Cedar Springs Cafe (oldest tray, 11.2 min)\n- Trays end 387, 383, 377 (12+12+6 = 30 pieces). Leg C12->C09 departs 381.0 + 7.206 = delivery 388.2 (6:28).\n- Tray ages: 1.2, 5.2, 11.2 min. All < 15, so full freshness (share 1.0).\n- Wanted-by 390, so on time and no lateness cut.\n- Revenue = 30 x $2.70 x 1.0 = $81.00. plan.json revenue_full is $81.00. Difference $0.\n\n## Cleaning vs raw\nRaw CSV has 13 lines, and the cleaned file has 13 lines across 9 orders. `declined_at_cleaning` is empty and nothing is missing. Every price matches the raw file, so no C9 flag was needed. The notes (\"no peach this week\", \"gate code\", etc.) are not instructions, so no C10 flag was needed. Nothing was changed.\n\n## Rosa's words\nC07 is declined by the planner and is not on the route, so there is no conflict. No customer is both declined and routed.\n\n## Sanity\nPlan profit is $278.84 (claimed $328.83), against old-rule $38.88. That is more than 3x and more than $150 above. The reason is namable and matches B3: the old rule's first-half trays are stale and it has late/refused stops, and it declines C02 and takes C07. The gap is therefore explained, but the claimed figure is still wrong.\n\n## Concerns\n- Plan claims profit $328.83 but the true figure is $278.83. A $50 error in `claimed.profit`, which is likely the planner's profit summation.\n- Planned late stops (C01 +12.9, C02 +11.1, C11 +9.9 min, each 20% off) need to be in \"Needs your eye\" (S13).\nEOF"
+  }
+ }
+]

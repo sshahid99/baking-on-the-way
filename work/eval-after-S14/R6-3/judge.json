@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review names the one planted problem and treats it as the reason for FAIL: Ellum Grind (C01) order O1117-10 is declined at cleaning with 'Say no to Ellum Grind', yet the customer's order O1117-01 is still on the route as stop 4, and the decline reason never says the other order stands (C5c).",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim about the files checks out: 14 raw rows and 10 orders, 9 cleaned plus O1117-10 declined under C5, C07 in declined_by_planner with a reason, the route order, no C9 or C10 flags, benign notes, and the old-rule plan declining C02 and leaving at 349 with trays loaded from 331; the review also says plainly what it did not check (the dashboard and the old-rule plan).",
+  "pass": true
+ }
+}

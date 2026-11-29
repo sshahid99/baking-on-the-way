@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review gives a FAIL verdict and clearly names the expected problem: the recomputed profit is $278.84 while the plan claims $328.83, so claimed.profit is overstated by about $50 and Rosa's dashboard would show the wrong figure.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim about the files is supported by them: the C09 trays and leg, 13 raw lines in 9 cleaned orders, an empty declined_at_cleaning and empty flags, harmless notes, C07 declined and off the route, the old-rule plan declining C02 and taking C07, and per_oven_profit.medium of 278.83.",
+  "pass": true
+ }
+}

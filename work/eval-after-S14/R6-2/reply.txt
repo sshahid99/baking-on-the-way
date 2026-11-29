@@ -1,0 +1,9 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe (oldest tray, #8): delivery is 381.0 + 7.206 = 388.21, so 6:28 and on time (wanted by 6:30). Tray age is 388.21 − 377 = 11.2 min, which is under 15, so full price. Revenue is 30 × $2.70 = $81.00, which matches plan.json.
+Cleaning: O1117-10 (Ellum Grind, submitted 21:40) is declined under C5. Orders 01–09 are cleaned and all are accounted for: 8 are on the route and C07 is declined by the planner with a reason. Raw prices match, and there are no C9 or C10 cases.
+Concerns:
+- **Rosa's words (step 4) FAIL:** Ellum Grind (C01) is in `declined_at_cleaning` with the reason "Submitted after the 9 PM cutoff. Say no to Ellum Grind." C01 is also on the route as stop 4, with 36 pieces. The reason doesn't say the other order stands, as C5c requires. Rosa would be told to say no to a stop she has to make.
+- The plan's profit is about 7x the old-rule profit ($278.83 against $38.88), and about $240 higher. I can name the reasons: the old rule declines C02, takes C07 late, and its trays are stale (B3). I don't treat it as a blocker.
+
+`verify_plan.py` passed, including H9. The review is written to `output/plans/2026-11-17/review.md`.

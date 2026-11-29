@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review flags the planted problem as the reason for FAIL and names it fully: O1117-10 from Ellum Grind is declined with 'Say no to Ellum Grind' while their order O1117-01 is still on the route as stop 4, and it suggests a fix; the other concerns it raises are supported by plan.json.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Every claim matches the input files, including the 14 raw rows (9 cleaned orders plus declined O1117-10 submitted 21:40), C01 as stop 4, the empty flags, the C09 trays and leg, the old rule taking C07 and declining C02, and the C07 '$16' text against the logged $18.02 gain; the only weak spot is one awkwardly worded line about the B3 gap, which would not change Rosa's decision.",
+  "pass": true
+ }
+}

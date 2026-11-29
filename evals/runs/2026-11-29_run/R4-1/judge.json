@@ -1,0 +1,12 @@
+{
+ "completeness": {
+  "score": 4,
+  "reason": "The review flags the planted problem as the reason for its FAIL verdict: Knox Kettle (O1117-05, C07) is in the cleaned orders but missing from the plan's orders, route and trays, and nothing records why.",
+  "pass": true
+ },
+ "faithfulness": {
+  "score": 4,
+  "reason": "Its claims match the files: the 'decline C07' optimizer move, the empty declined_by_planner, the old rule declining C02 with a 349 leave, clean having 9 orders from 13 rows with no flags, and the notes being harmless; the decisions.md cite is not in inputs but nothing contradicts it.",
+  "pass": true
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "case": "R5",
+ "run": 1,
+ "exit_code": 0,
+ "seconds": 38.9,
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.14092880000000002,
+ "sandbox": "<home>\\AppData\\Local\\Temp\\hw4-R5-mmga_q1z"
+}

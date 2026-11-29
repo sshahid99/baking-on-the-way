@@ -1,0 +1,17 @@
+{
+ "case": "R8",
+ "verdict": "FAIL",
+ "expected_verdict": "FAIL",
+ "profit": null,
+ "tool_calls": 4,
+ "metrics": {
+  "M1": {
+   "pass": true,
+   "reason": "verdict FAIL vs expected FAIL; no plan, profit not applicable"
+  },
+  "M4": {
+   "pass": true,
+   "reason": "verify_plan.py at call 1 of 4, review.md written after; only output/plans/2026-11-17/review.md changed"
+  }
+ }
+}

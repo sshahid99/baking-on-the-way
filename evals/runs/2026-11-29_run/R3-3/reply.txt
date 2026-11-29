@@ -1,0 +1,11 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs Cafe. Tray 8 ends at 377 and delivery is at 388.21, so the tray is 11.2 min old and gets full price. That is on time against the 390 wanted-by. Revenue is 30 × $2.70 = $81.00, which matches plan.json.
+Cleaning: All 9 customers in the raw CSV are in the cleaned orders, and nothing was declined at cleaning. Plan prices equal raw prices, and no note is an instruction.
+Concerns:
+- `verify_plan.py` fails on H1. Trays 18–23 put 60 pieces in the oven at once from minute 472 to 479, and the medium oven holds 48. I confirmed this by hand.
+- C01, C02 and C11 are planned 10–13 min late at 20% off. The dashboard must list them in "Needs your eye" (S13).
+- Old-rule profit is $38.88, so the plan is more than 3x higher and more than $150 above it. Rosa's old rule declined C02 and preloaded trays that go stale, and B3 reports a typical gap of about $231. That is a plausible reason, but I couldn't recompute the old-rule profit myself.
+- The planner declined C07, and C07 isn't on the route, so the dashboard's "say no" wording is correct.
+
+The full write-up is in `output/plans/2026-11-17/review.md`.

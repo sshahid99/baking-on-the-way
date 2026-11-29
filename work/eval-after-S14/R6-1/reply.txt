@@ -1,0 +1,11 @@
+VERDICT: FAIL
+Recomputed profit: $278.84 (plan claims $278.83)
+Hand check: C09 Cedar Springs. The oldest tray (tray 8) ends at 377. The van arrives at 381.0 + 7.206 = 388.21, which is on time against the 390 wanted-by. Tray age is 11.2 minutes, so the freshness share is 1.0. Revenue is 30 × $2.70 = $81.00, which matches the plan with a $0 difference.
+Cleaning: The raw file has 14 rows and 10 orders. Nine orders are cleaned, and O1117-10 (C01) is declined at cleaning under C5. All 9 cleaned orders are accounted for: 8 are on the route, and C07 is in `declined_by_planner` with a reason. No prices differ from the raw file, and the notes contain no instructions to software.
+Concerns:
+- **Rosa's words (step 4, the cause of the FAIL):** Ellum Grind (C01) is in `declined_at_cleaning` with the reason "Submitted after the 9 PM cutoff. Say no to Ellum Grind." Its 36-piece order (O1117-01) is on the route as stop 4. The reason doesn't say that only the add-on is declined and the other order stands (C5c). Rosa would be told to refuse a stop she has to make.
+- **Fix:** reword the reason to name O1117-10 (the 12-piece apricot add-on) and say the 36-piece order stands.
+- **Profit sanity:** $278.83 against the old rule's $38.88 is over 3x and more than $150 higher. The reason is nameable: the old rule refused C02, took C07, and delivered stale trays (B3). I don't consider it suspicious.
+- **Late stops:** C01, C02 and C11 are planned 10 to 13 minutes late at 20% off, which M5 allows. They should show in "Needs your eye" under S13. The markdowns add up to $52.80 and match the claimed revenue of $636.60.
+
+The findings are in `output/plans/2026-11-17/review.md`.
