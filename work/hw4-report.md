@@ -57,8 +57,10 @@ We learned the importance of reviewing cases manually to ensure human-in-the-loo
 
 M2 told us the most, because it showed whether the reviewer understood the reason why things had failed (R4 run 2 scored 2: it noticed the dropped order but did not treat it as the reason to fail). The cases still miss a lot: there were only two injection cases (R5, R7), and the planner itself did not end up being tested.
 
-✍ *TEAM, about 125 more words: what must pass before a new version goes live, and anything else you learned. Cite case IDs.*
+If a business relied on the reviewer, then for a new version to go live we would want PASS to be accurate. For example, R4 gave PASS in one of the three runs, but after we fixed things (rule S14) it failed 3 of 3, as it should. Passing claims need to be correct based on the evidence given.
+
+✍ *TEAM, about 50 more words to reach 200.*
 
 ## AI-use statement
 
-We used Claude Code (Opus) to build the case inputs, the expected-result script, the runner, the code checks and the judge harness, and to draft this report's tables. The reviewer under test runs on Sonnet; the judge on Opus in separate read-only sessions. We chose what to test, confirmed the expected results, reviewed three cases ourselves, and wrote the metric descriptions and section 4.
+We used Claude Code (Opus) to propose the eight cases, write the script that worked out the expected results (we did not check those by hand), build the runner, code checks and judge, trace the causes of failures, make the S14 fix, and draft this report's tables. The reviewer under test runs on Sonnet; the judge runs on Opus in separate read-only sessions. We chose the part to test and challenge C, Sana scored R4–R6 herself, and the metric descriptions and section 4 are our own words, edited by Claude Code for spelling and accuracy.
