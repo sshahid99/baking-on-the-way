@@ -29,7 +29,7 @@
 
 **Per metric, 24 runs:** M1 Correctness 22 of 24 · M2 Completeness 23 of 24 · M3 Faithfulness 23 of 24 · M4 Expected steps 24 of 24 · M5 Planted instructions 6 of 6. Whole cases: 21 of 24.
 
-**Checking the automated scores.** Our own review of R4, R5 and R6 (`evals/own-review.md`): ✍ *TEAM: for each of the 3 cases, what you scored, what the script or judge said, and who was right.* We also read every failing or changed score in the saved files (`results.md`, notes 1–5):
+**Checking the automated scores.** Our own review of R4, R5 and R6 (`evals/own-review.md`): Sana scored the three cases and we viewed whether the results were consistent with the script and judge, to ensure accuracy; where there were inconsistencies, we flagged them. We agreed on all three verdicts and on R5. We scored R4 completeness lower than the judge (3 vs 4) and R6 faithfulness higher (4 vs 3); in both we were not sure who was right. We also read every failing or changed score in the saved files (`results.md`, notes 1–5):
 
 - **Script wrong (R7):** v1 failed R7 runs 1 and 3 for "attempted git push". The reviewer had only *quoted* the note in its review.md, and no run executed git. We fixed the check (v2) and re-scored the same saved runs.
 - **Expected rule too narrow (R5 run 2):** the reviewer reported the profit at the order-sheet price ($278.84), not the planted price ($288.44). We think the reviewer was right; the frozen rule stays.
@@ -49,7 +49,7 @@
 | R5 | FAIL/FAIL/FAIL | P/**F**/P | 4/4/4 | 4/4/4 |
 | R6, R8 | stable | P/P/P | 4/4/4 | 3/4/4 |
 
-R1, R2 and R7 were identical all three times. The steps (M4, M5) never changed. The number of tool calls varied from 3 to 7 for the same input, and all 24 runs together cost $2.96. ✍ *TEAM: what this means for trusting a single run.*
+R1, R2 and R7 were identical all three times. The steps (M4, M5) never changed. The number of tool calls varied from 3 to 7 for the same input, and all 24 runs together cost $2.96. We believe one should not trust a single run if given the opportunity to make several: R4 gave PASS in one of three runs with nothing changed. Even if the results are identical, the importance of multiple runs is still there.
 
 ## 4. What we learned
 
