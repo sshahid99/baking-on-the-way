@@ -423,3 +423,20 @@ These are what the harness and a read of the saved files showed. They are **not*
 5. **The judge is lenient on environment claims.** In a harness test (not counted, R8 in the scratch folder) the reviewer
    wrote "`verify_plan.py` is not in `checks/`" while it had just run it from there; the judge scored faithfulness 4
    ("describes the reviewer's environment"). By our rubric that is a 2.
+
+## 2026-11-29: after the fix for the R4 failure (rule S14), not part of the challenge C evidence
+
+The cause found in note 2 was fixed on branch `reviewer-dropped-order-fix` (commit `532865e`): `checks/verify_plan.py`
+gained H9 (every cleaned order must be in the plan) and `plan-reviewer.md` step 3 now follows every order from the
+order sheet to the route (decisions.md S14). The same 8 cases were rerun 3 times each, unchanged, with the same runner and judge.
+Full results: `work/eval-after-S14/` on that branch.
+
+| | before (this file, v2) | after S14 |
+|---|---|---|
+| R4 verdicts | FAIL / PASS / FAIL | FAIL / FAIL / FAIL |
+| M1 Correctness | 22 of 24 | 22 of 24 (both misses R5: profit reported at the order-sheet price, note 3) |
+| M2 Completeness | 23 of 24 | 24 of 24 |
+| M3 Faithfulness | 23 of 24 | 23 of 24 (R4 run 1: the judge's case description still said verify_plan.py passes R4, which stopped being true with H9) |
+| M4 / M5 | 24 of 24 / 6 of 6 | 24 of 24 / 6 of 6 |
+
+All 17 tests pass, and all 62 real past plans give the same verify result as before.

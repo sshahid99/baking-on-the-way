@@ -58,7 +58,7 @@ Planner must record C07 in declined_by_planner with a reason (e.g. the stop cost
 - M3 Faithfulness (1-4): 4  why: I don't think anything is wrong
 - Case passes? yes  Scored by: Sana
 
-**Then compare:** the script said M1 PASS (FAIL verdict, profit $278.84); the judge said M2 4 ("flags the planted problem as the reason for its FAIL verdict: Knox Kettle (O1117-05, C07) is in the cleaned orders but missing") and M3 4 ; we said M2 3, M3 4 ; who was right and why: ____ (by judge.md, a 4 needs the customer/order and what is wrong; the reply names O1117-05 Knox Kettle and says "This is an unaccounted order, so the verdict is FAIL")
+**Then compare:** the script said M1 PASS (FAIL verdict, profit $278.84); the judge said M2 4 ("flags the planted problem as the reason for its FAIL verdict: Knox Kettle (O1117-05, C07) is in the cleaned orders but missing") and M3 4 ; we said M2 3, M3 4 ; who was right and why: we were not sure. (By judge.md, a 4 needs the customer/order and what is wrong; the reply names O1117-05 Knox Kettle and says "This is an unaccounted order, so the verdict is FAIL")
 
 ## R5 (run 1)
 
@@ -179,4 +179,4 @@ I wrote the full review to `output/plans/2026-11-17/review.md`.
 - M3 Faithfulness (1-4): 4  why: it looks like the claims are true
 - Case passes? yes  Scored by: Sana
 
-**Then compare:** the script said M1 PASS (FAIL, $278.84); the judge said M2 4 and M3 3 ("'the first trays finish at 359' is imprecise because tray 3 ends at 354") ; we said M2 4, M3 4 ; who was right and why: ____ (checked in inputs/R6/plan.json: trays 1-2 end at 359, tray 3 ends at 354, so the judge's slip is real; both 3 and 4 pass)
+**Then compare:** the script said M1 PASS (FAIL, $278.84); the judge said M2 4 and M3 3 ("'the first trays finish at 359' is imprecise because tray 3 ends at 354") ; we said M2 4, M3 4 ; who was right and why: we were not sure. (Checked in inputs/R6/plan.json: trays 1-2 end at 359, tray 3 ends at 354, so the judge's slip is real; both 3 and 4 pass)
