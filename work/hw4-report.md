@@ -53,7 +53,9 @@ R1, R2 and R7 were identical all three times. The steps (M4, M5) never changed. 
 
 ## 4. What we learned
 
-✍ *TEAM, 200–300 words in your own words, citing case IDs and lines in results.md: Which metric told you the most? What did checking the scripts and judge show, and would you trust them unchecked? What do the cases still miss, and what must pass before a new version goes live?*
+We learned the importance of reviewing cases manually to ensure human-in-the-loop interventions. Checking the scripts and judge showed how impressive agentic processes can be, but we would not trust them unchecked.
+
+✍ *TEAM, about 170 more words: which metric told you the most, what the cases still miss, and what must pass before a new version goes live. Cite case IDs.*
 
 ## AI-use statement
 
