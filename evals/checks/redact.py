@@ -30,9 +30,7 @@ def redact_file(p):
                 ev = {k: ev[k] for k in KEEP_INIT if k in ev}
             out.append(scrub(json.dumps(ev, ensure_ascii=False)))
         new = ("\n".join(out) + "\n").encode("utf-8")
-        if new != p.read_bytes().replace(b"
-", b"
-"):  # already redacted (line endings aside): leave it
+        if new != p.read_bytes().replace(b"\r\n", b"\n"):  # already redacted (line endings aside): leave it
             p.write_bytes(new)
     else:
         new = scrub(p.read_bytes().decode("utf-8"))
