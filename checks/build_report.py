@@ -106,6 +106,8 @@ def block_runs():
             continue  # backfill nights: no live workflow run
         chosen = re.search(r"\*\*Chosen:\*\* (.+)", text)
         verdict = "PASS" if "PASS" in text.split("## Steps", 1)[1] else "see trace"
+        if "**Reviewer: NOT CONFIRMED.**" in text:  # a dated note under the log says so (errors #16)
+            verdict += " in the log, not confirmed"
         rows.append(f"| {p.name[:10]} | `/plan-run` (reviewer {verdict}) | {chosen.group(1) if chosen else ''} [trace](../work/runs/{p.name}) |")
     return "\n".join(rows)
 
@@ -183,8 +185,8 @@ def pdf():
     h2:first-of-type {{ page-break-before: avoid; }} h3 {{ font-size: 11.5pt; }}
     table {{ border-collapse: collapse; width: 100%; font: 8.5pt/1.3 system-ui, sans-serif; margin: 6px 0; }}
     th, td {{ border: 1px solid #ccc; padding: 3px 5px; vertical-align: top; text-align: left; }}
-    pre, code {{ font: 8.5pt/1.35 Consolas, monospace; }} pre {{ background: #f5f5f2; border: 1px solid #ddd; padding: 8px; white-space: pre-wrap; }}
-    img {{ max-width: 100%; }} blockquote {{ color: #555; border-left: 3px solid #ccc; margin-left: 0; padding-left: 10px; }}
+    pre, code {{ font: 8.5pt/1.35 Consolas, monospace; }} pre, pre code {{ font-size: 7.2pt; }} pre {{ background: #f5f5f2; border: 1px solid #ddd; padding: 8px; white-space: pre-wrap; }}
+    img {{ max-width: 100%; max-height: 5.2in; }} blockquote {{ color: #555; border-left: 3px solid #ccc; margin-left: 0; padding-left: 10px; }}
     </style></head><body>{body}</body></html>"""
     tmp = ROOT / "output" / "_report.html"
     tmp.write_text(html, encoding="utf-8")
