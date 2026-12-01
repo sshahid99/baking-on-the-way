@@ -109,8 +109,8 @@ evidence. **One must be a time you overruled the agent or caught its mistake.**
 
 **D-F · Agents: an MCP that looks at the page Rosa reads** (S12; errors #14, #15)
 - Why Chrome DevTools MCP: our checks tested the JSON, not the page. Its first look found a stray
-  scrollbar and a console error (fixed). On Nov 17 it showed that three late stops aren't flagged
-  under "Needs your eye" (still open).
+  scrollbar and a console error (fixed). On Nov 17 its screenshot showed that three late stops weren't
+  flagged under "Needs your eye" (fixed Nov 29, S13: they now show there, with a message to copy).
 
 Suggested pair: **D-A** (business, one of you) + **D-B** (overruled, the other); add **D-D** if time.
 
@@ -122,7 +122,7 @@ Suggested pair: **D-A** (business, one of you) + **D-B** (overruled, the other);
 | Why does verify_plan.py re-type the rules instead of importing them? | decisions S4 | If it imported the planner, a bug in the planner would also be in the check, and it would pass |
 | Explain the optimizer loop in plain words | `bakery/optimize.py`; any trace's round table | Start with the simple plan, try every small change (swap stops, say no to one, leave earlier), keep the best one, repeat until no change adds a dollar or 20 rounds |
 | Why can't the planner import truth.py? | `AGENTS.md`; `tests/` "never imports" test | truth.py is the simulated real world. If the planner peeked, it would look accurate without learning anything |
-| Where did an agent get something wrong? | `work/errors-caught.md` (15 rows) | Pick #3, #6 or #12 |
+| Where did an agent get something wrong? | `work/errors-caught.md` (16 rows) | Pick #3, #6, #12 or #16 (#16: a run log said all the mornings were kept, but six were missing; caught before merging) |
 | Why the hook? | `.claude/hooks/pre_push_check.py`, `work/hook-log.md` | Tests run before every push automatically; it blocked a bad push on Nov 18 |
-| How do you know $279 is right? | trace + review.md + `runs` row | Planner, reviewer (recomputed separately) and database all agree; ✍ plus your hand check |
+| How do you know $279 is right? | trace + review.md + `runs` row | Planner, reviewer (recomputed separately) and database all agree; The hand checks (`checks/hand-checks.md`) are for Nov 9, not Nov 17: they check the same revenue and cost rules |
 | What can't it tell Rosa? | dashboard footer | Road closures, a sick driver, a café changing its order in the morning, gas |
